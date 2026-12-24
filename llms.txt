@@ -28,5 +28,5 @@ Brands we audited on our own initiative. They are not clients.
 - [Tabby · 96/100](https://whocitesyou.com/samples/tabby-mini-audit.html)
 - [Cal.com · 83/100](https://whocitesyou.com/samples/calcom-mini-audit.html)
 - [beehiiv · 79/100](https://whocitesyou.com/samples/beehiiv-ai-visibility-audit.html)
-- [Sarwa · 72/100](https://whocitesyou.com/samples/sarwa-mini-audit.html)
+- [Sarwa · 73/100](https://whocitesyou.com/samples/sarwa-mini-audit.html)
 - [Ziina · 43/100](https://whocitesyou.com/samples/ziina-ai-visibility-audit.html)
