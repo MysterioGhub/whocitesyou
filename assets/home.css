@@ -1414,6 +1414,8 @@ body:not(.live) #check:has(.sent) .finish {
 body:not(.live) #check:has(.sent) .finish .tag {
   top: calc(100% - min(58cqw, 51.56cqh));
 }
+
+#check .split p a {text-decoration:underline; text-underline-offset:.17em}
 /* Keep the view down the cable clear. Each control picks up the local scene tint. */
 header {
   background: none;

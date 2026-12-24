@@ -243,3 +243,17 @@
   .feature :is(h1,h2,h3,figcaption,.hero-sub) {break-after:avoid-page}
   .feature :is(figure,table,.range,.score-card) {break-inside:avoid-page}
 }
+
+/* Free check example */
+.matrix .out {background:url(audience.svg) left center/cover no-repeat}
+.letter {background:white; border-radius:28px; padding:clamp(22px,3vw,48px); box-shadow:0 18px 40px -26px #1c3971}
+.letter h3 {margin-top:1.4em; font-size:clamp(21px,1.6vw,26px)}
+.letter .subject {padding-bottom:1em; margin-bottom:1em; border-bottom:1px solid #09164033}
+.letter blockquote {margin:1em 0 1.6em; padding:1em 1.2em; border-radius:18px; background:var(--ice)}
+.letter blockquote footer {margin-top:.5em; font-size:16px; font-weight:700}
+
+/* Software study */
+.versus div {grid-template-columns:24% 1fr 1fr; font-size:max(12px,3.9cqw)}
+.versus .heads {font-size:max(12px,3.4cqw); text-align:center; margin-bottom:0}
+.versus i {width:16.6%}
+.feature table + h3, .matrix-wrap + h3 {margin-top:1.8em}
