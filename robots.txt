@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://whocitesyou.com/sitemap.xml

@@ -1,0 +1,40 @@
+/* The cable runs behind the controls only while the page is at rest. */
+body > header {
+  position: absolute;
+  inset: 0 0 auto;
+  background: none;
+  z-index: 9;
+  pointer-events: none;
+}
+body > header.tracking { position: fixed }
+header .top > * { pointer-events: auto }
+header .top::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: var(--tint, #d7e8ff);
+}
+body > header:not(.away) .top::before { display: none }
+body > header .top > :is(.logo, nav, #menu, #motion) {
+  background: var(--tint, #d7e8ff);
+  border-radius: 40px;
+}
+body:has(main.report) header.retreat:not(:has(:focus-visible,.open)) .top > [data-free],
+header.retreat:not(:has(:focus-visible,.open)) .top > :not([data-free]),
+header.retreat:not(:has(:focus-visible,.open)) .top::before {
+  transform: translateY(calc(-100% - var(--bar)));
+  pointer-events: none;
+}
+@media (prefers-reduced-motion: no-preference) {
+  body:has(main.report) > header .top > [data-free],
+  body:not(.paused) > header .top > :is(.logo,nav,#menu,#motion),
+  body:not(.paused) > header .top::before { transition: transform .18s ease-out }
+}
+header:has(:focus-visible) .top > * { transition: none !important }
+@media(max-width:800px) {
+  body > header .top #links.open { border-radius: 0 }
+}
+@media print {
+  body > header { display: none }
+}

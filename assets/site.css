@@ -1,0 +1,298 @@
+@font-face {
+  font-family: Schibsted;
+  src: url(fonts/schibsted-grotesk.woff2);
+  font-weight: 400 900;
+  font-display: swap;
+}
+:root {
+  --ink: #091640;
+  --blue: #1645cf;
+  --sky: #c7dcff;
+  --lemon: #e5ff46;
+  --ice: #f5faff;
+  --pink: #ffb6a3;
+  --pad: max(6vw, (100vw - 1240px)/2);
+  --bar: 76px;
+  scroll-padding-top: var(--bar);
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--sky);
+  font:
+    500 18px/1.5 Schibsted,
+    Arial,
+    sans-serif;
+  letter-spacing: -0.009em;
+}
+[hidden] {
+  display: none !important;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+  letter-spacing: inherit;
+  border: 0;
+  background: none;
+}
+button,
+summary {
+  cursor: pointer;
+}
+:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 3px;
+  box-shadow: 0 0 0 6px white;
+}
+.bound {
+  margin-inline: var(--pad);
+}
+h1,
+h2,
+h3,
+p,
+blockquote {
+  margin: 0;
+}
+h1,
+h2,
+h3 {
+  font-weight: 850;
+  letter-spacing: -0.034em;
+  line-height: 0.99;
+}
+.top,
+nav {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+.top {
+  height: var(--bar);
+  font-size: 16px;
+  font-weight: 700;
+  gap: 16px;
+}
+.logo {
+  font-weight: 900;
+  font-size: 27px;
+  letter-spacing: -0.033em;
+  margin-right: auto;
+}
+.logo span {
+  color: var(--blue);
+}
+nav {
+  margin-right: 3vw;
+}
+#motion,
+#menu {
+  padding: 6px;
+  font-weight: 800;
+}
+#motion {
+  width: 36px;
+  height: 36px;
+  border: 1px solid;
+  border-radius: 50%;
+}
+.button {
+  background: var(--ink);
+  color: white;
+  border-radius: 100px;
+  font-weight: 750;
+  display: inline-flex;
+  align-items: center;
+  padding: 16px 24px;
+  font-size: 17px;
+  justify-content: center;
+}
+.top .button {
+  font-size: 15px;
+  padding: 11px 18px;
+}
+.arrow:after {
+  content: '↗';
+  margin-left: 20px;
+}
+.button:hover {
+  background: var(--blue);
+  text-decoration: none;
+}
+footer.bound {
+  margin: 0;
+  padding-inline: var(--pad);
+  display: flex;
+  justify-content: space-between;
+  gap: 26px;
+  flex-wrap: wrap;
+  font-size: 16px;
+}
+footer a {
+  display: block;
+  margin: 8px 0;
+}
+footer .logo span {
+  color: var(--lemon);
+}
+@media (max-width: 1000px) {
+  :root {
+    --pad: 4vw;
+  }
+  body {
+    font-size: 16px;
+  }
+  nav {
+    gap: 12px;
+    margin-right: 0;
+  }
+}
+@media (max-width: 800px) {
+  :root {
+    --pad: 5vw;
+    --bar: 60px;
+  }
+  .logo {
+    font-size: 21px;
+  }
+  .top {
+    gap: 6px;
+  }
+  .top .button {
+    font-size: 13px;
+    padding: 10px 12px;
+  }
+  #motion {
+    font-size: 12px;
+    height: 28px;
+    width: 28px;
+    padding: 2px;
+  }
+  #menu {
+    font-size: 13px;
+  }
+  nav {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    justify-content: center;
+    background: var(--sky);
+    font-size: 14px;
+    padding: 10px;
+  }
+  #menu:not([hidden]) + nav:not(.open) {
+    display: none;
+  }
+}
+@media (max-width: 370px) {
+  .top .button {
+    padding: 9px 7px;
+    font-size: 12px;
+  }
+  .logo {
+    font-size: 18px;
+  }
+}
+@media (min-width: 801px) {
+  #menu {
+    display: none;
+  }
+}
+@media (max-width: 350px) {
+  .top {
+    gap: 3px;
+  }
+  #menu {
+    padding: 3px;
+  }
+}
+@media (max-width: 800px) {
+  #menu[hidden] + nav {
+    position: static;
+    order: 3;
+    width: 100%;
+  }
+  .top:has(#menu[hidden]) {
+    flex-wrap: wrap;
+    height: auto;
+    padding-top: 8px;
+  }
+}
+.top nav {
+  padding: 9px 18px;
+  margin: auto;
+}
+.top .logo {
+  margin: 0 -10px;
+  padding: 3px 10px;
+}
+.top #menu {
+  margin-left: auto;
+}
+@media (min-width: 801px) {
+  .top nav {
+    margin-left: min(8vw, max(0px, 45vw - 420px));
+  }
+  .top #motion {
+    margin-left: auto;
+  }
+}
+@media (max-width: 800px) {
+  .top nav {
+    background: var(--tint, var(--sky));
+  }
+}
+@media (min-width: 801px) and (max-width: 1050px) {
+  .top nav {
+    gap: 13px;
+    padding: 9px 10px;
+    font-size: 14px;
+  }
+  .top {
+    gap: 9px;
+  }
+  .top .logo {
+    font-size: 22px;
+  }
+}
+a { text-decoration: underline; text-underline-offset: .18em }
+header a, .button, .logo { text-decoration: none }
+header .button { white-space: nowrap }
+header #motion[hidden] + .button { margin-left: auto }
+footer.bound { background: var(--ink); color: white; padding-block: 64px }
+footer a, .legal a { overflow-wrap: anywhere }
+footer a:hover { color: var(--lemon) }
+.legal {
+  padding: calc(var(--bar) + 5vw) var(--pad) 7vw;
+  background: linear-gradient(var(--sky),var(--ice) 420px);
+}
+.legal article { max-width: 720px; margin: auto }
+.legal h1 { font-size: clamp(42px, 6vw, 78px); text-wrap: balance }
+.legal h1 + p { font-size: 15px; font-weight: 700; margin-bottom: 40px; color: var(--blue) }
+.legal h2 { margin: 1.5em 0 .5em; font-size: clamp(28px, 3vw, 38px) }
+.legal p { margin-block: 1em; line-height: 1.65 }
+.legal b { font-weight: 800 }
+@media(max-width:800px){
+  :root:has(#menu[hidden]) { --bar: 108px }
+  .legal { font-size: 16px; padding-bottom: 55px }
+  .top nav { gap: 12px; font-size: 13px; padding: 10px 4px }
+}
+@media print {
+  footer.bound { display: none }
+  .legal { padding: 0 }
+}

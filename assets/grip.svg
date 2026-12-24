@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="200 -300 450 900">
+<defs>
+<linearGradient id="metal" x2=".92" y2=".06" spreadMethod="reflect">
+<stop stop-color="#17214a"/><stop offset=".22" stop-color="#deecff"/><stop offset=".36" stop-color="#fff"/><stop offset=".52" stop-color="#4b5f89"/><stop offset=".76" stop-color="#071533"/><stop offset="1" stop-color="#bbcbea"/>
+</linearGradient>
+<g id="arm">
+<path d="M65 170L155 240 205 403 163 497 175 405 126 266 50 199Z" fill="url(#metal)" stroke="#334569" stroke-width="3"/>
+<g fill="url(#metal)" stroke="#111939" stroke-width="7"><circle cx="62" cy="181" r="21"/><circle cx="141" cy="255" r="16"/><circle cx="190" cy="403" r="15"/></g>
+</g>
+</defs>
+<g transform="translate(425 0)">
+<path d="M0 -300V155" stroke="#091640" stroke-width="43"/>
+<path d="M0 -300V139" stroke="#253357" stroke-width="62" stroke-dasharray="10 18" transform="skewY(13)"/>
+<rect x="-70" y="125" width="140" height="102" fill="url(#metal)" rx="9"/>
+<use href="#arm"/><use href="#arm" transform="scale(-1 1)"/>
+
+</g>
+</svg>

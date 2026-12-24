@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 350">
+<defs>
+<radialGradient id="blue" cx=".37" cy=".24" r=".79"><stop stop-color="#65acff"/><stop offset=".75" stop-color="#1647bc"/><stop offset="1" stop-color="#09285c"/></radialGradient>
+<g id="eyes"><ellipse rx="19" ry="37" cx="-38"/><ellipse rx="19" ry="37" cx="38"/><path d="M-39 -17h1m74 0h1" stroke="#bbcbea" stroke-width="10" stroke-linecap="round"/></g>
+<g id="shine" fill="white"><path d="M-95 -79q23 18 65 18l-12 -24 -32 -12Z" opacity=".8"/><path opacity=".32" d="M73 -66q27 35 18 87l40 5q9 -61 -20 -112Z"/></g>
+<g id="sad"><circle r="175" fill="url(#blue)"/><use href="#shine"/><use href="#eyes" y="-25"/><path d="M-54 40Q0 7 54 40" stroke="#091640" stroke-width="12" fill="none" stroke-linecap="round"/></g>
+<g id="surprised"><circle r="175" fill="url(#blue)"/><use href="#shine"/><use href="#eyes" y="-34"/><ellipse cy="45" rx="16" ry="21"/></g>
+</defs>
+<g fill="#091640"><use href="#sad" transform="translate(175 175) rotate(-14)"/><use href="#surprised" transform="translate(525 175) rotate(13)"/></g></svg>
