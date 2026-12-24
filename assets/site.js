@@ -92,7 +92,8 @@ if (!selected) {
   if (/^https:\/\/buy\.stripe\.com\/[^/?#\s]+/.test(url)) {
     button.href = url;
     button.textContent = "Pay " + selected.dataset.price + " with Stripe";
-    document.querySelector(".invoice").hidden = true;
+    document.querySelector(".invoice").textContent =
+      "Stripe may show your local currency first. Choose USD to pay the listed price.";
   }
 }
 
