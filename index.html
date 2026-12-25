@@ -1,385 +1,212 @@
 <!doctype html>
-<html lang="en"><head>
+<html lang="en" data-mode="example"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Does AI recommend you, or your competitor? | WhoCitesYou</title>
+<title>We fix what gets you left out of AI answers | WhoCitesYou</title>
+<meta name="description" content="We ask ChatGPT, Gemini and Perplexity what your buyers ask, write the fixes and test again on day 30. Read finished audits before you buy.">
 <link rel="canonical" href="https://whocitesyou.com/">
-<meta name="description" content="We ask ChatGPT, Gemini and Perplexity the questions your buyers ask, fix the reasons you are missing, then test again.">
-<meta property="og:title" content="Does AI recommend you, or your competitor?">
-<meta property="og:image" content="https://whocitesyou.com/assets/og.png">
-<link rel="icon" href="assets/marker.svg">
+<meta property="og:title" content="Your buyers ask AI what to buy. We fix what gets you left out.">
+<meta property="og:description" content="We ask ChatGPT, Gemini and Perplexity what your buyers ask, write the fixes and test again on day 30. Read finished audits before you buy.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://whocitesyou.com/">
+<meta property="og:image" content="https://whocitesyou.com/assets/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#b9c9fa">
+<link rel="icon" href="assets/icon.svg">
+<link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/home.css">
-<link rel="stylesheet" href="assets/header.css">
-<script defer src="assets/config.js">
-</script>
-<script defer src="assets/site.js">
-</script>
-<script type="application/ld+json">{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Organization",
-      "@id": "https://whocitesyou.com/#company",
-      "name": "WhoCitesYou",
-      "legalName": "Deep Mist AI FZE LLC",
-      "email": "socialmedia@whocitesyou.com",
-      "url": "https://whocitesyou.com/"
-    },
-    {
-      "@type": "Service",
-      "name": "AI visibility audits and fixes",
-      "provider": {
-        "@id": "https://whocitesyou.com/#company"
-      },
-      "offers": [
-        {
-          "@type": "Offer",
-          "name": "Free check",
-          "price": "0",
-          "priceCurrency": "USD",
-          "description": "3 buyer questions on 3 engines. One clear finding by email."
-        },
-        {
-          "@type": "Offer",
-          "name": "Audit",
-          "price": "249",
-          "priceCurrency": "USD",
-          "description": "12 buyer questions on 3 engines. We repeat the questions that matter most. Get every answer and a ranked fix list in 5 business days. Start a sprint within 30 days for full credit."
-        },
-        {
-          "@type": "Offer",
-          "name": "Fix Sprint",
-          "price": "1490",
-          "priceCurrency": "USD",
-          "description": "The full audit. Up to 10 fixes written and ready to publish. We publish them if you give us access. A ready-to-send pitch for each list or review site worth being on. A full retest on day 30 with a before and after report."
-        },
-        {
-          "@type": "Offer",
-          "name": "Ongoing",
-          "price": "490",
-          "priceCurrency": "USD",
-          "description": "4 new fixes a month, a monthly retest and a short written report. Cancel any time.",
-          "priceSpecification": {
-            "@type": "UnitPriceSpecification",
-            "price": 490,
-            "priceCurrency": "USD",
-            "unitText": "month"
-          }
-        }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Do you guarantee a recommendation?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "We cannot promise what an AI will say. We promise the work, the evidence and the retest."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Why not use a $29 tracking tool?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "A tool tells you the score. We do the work that can change it."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Do you need access to our site?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Only if you want us to publish the fixes. Otherwise we send everything to your team."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Which engines do you test?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "We ask ChatGPT, Gemini and Perplexity the same questions in fresh chats."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What happens to our data?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "We use your details to deliver the work. We test with public brand information. Keep private customer data out of your request."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I get a refund?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Get a full refund any time before we start collecting answers. For a Fix Sprint, after audit delivery and before fixes begin, we refund the price less $249. Cancel Ongoing any time and we won\u2019t charge you after the current month. If we fail to deliver what is listed, we redo the work or refund you."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Who does the work?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "We collect the answers in fresh chats, software scores them and a person checks every report. Our team at Deep Mist AI FZE LLC reviews the findings and prepares the fixes."
-          }
-        }
-      ]
-    }
-  ]
-}</script><script defer src="assets/home.js"></script></head><body>
-<header>
-<div class="bound top"><a class="logo" href="./">WhoCites<span>You</span></a>
-<button hidden id="menu" aria-controls="links" aria-expanded="false">Menu</button>
-<nav id="links"><a href="#proof">Answers</a><a href="#results">Results</a><a href="#pricing">Pricing</a><a href="methodology.html">Method</a></nav>
-<button hidden id="motion" aria-label="Pause animation">Ⅱ</button><a class="button" data-free href="#check">Free check</a>
+<script>if (matchMedia('(min-height: 520px)').matches) document.documentElement.classList.add('js')</script>
+<script defer src="assets/config.js"></script>
+<script defer src="assets/home/questions.js"></script>
+<script defer src="assets/home/scene.js"></script>
+<script defer src="assets/home/main.js"></script>
+<script defer src="assets/home/job.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://whocitesyou.com/#company","name":"WhoCitesYou","legalName":"Deep Mist AI FZE LLC","email":"socialmedia@whocitesyou.com","url":"https://whocitesyou.com/"},{"@type":"Service","name":"AI visibility audits and fixes","provider":{"@id":"https://whocitesyou.com/#company"},"offers":[{"@type":"Offer","name":"Free check","price":"0","priceCurrency":"USD","description":"3 buyer questions on 3 engines. One clear finding by email."},{"@type":"Offer","name":"Audit","price":"249","priceCurrency":"USD","description":"12 buyer questions on 3 engines. We repeat the questions that matter most. Get every answer and a ranked fix list in 5 business days. Start a sprint within 30 days for full credit."},{"@type":"Offer","name":"Fix Sprint","price":"1490","priceCurrency":"USD","description":"The full audit. Up to 10 fixes written and ready to publish. We publish them if you give us access. A ready-to-send pitch for each list or review site worth being on. A full retest on day 30 with a before and after report."},{"@type":"Offer","name":"Ongoing","price":"490","priceCurrency":"USD","description":"4 new fixes a month, a monthly retest and a short written report. Cancel any time.","priceSpecification":{"@type":"UnitPriceSpecification","price":490,"priceCurrency":"USD","unitText":"month"}}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do you guarantee a recommendation?","acceptedAnswer":{"@type":"Answer","text":"We cannot promise what an AI will say. We promise the work, the evidence and the retest."}},{"@type":"Question","name":"Why not use a $29 tracking tool?","acceptedAnswer":{"@type":"Answer","text":"A tool tells you the score. We do the work that can change it."}},{"@type":"Question","name":"Do you need access to our site?","acceptedAnswer":{"@type":"Answer","text":"Only if you want us to publish the fixes. Otherwise we send everything to your team."}},{"@type":"Question","name":"Which engines do you test?","acceptedAnswer":{"@type":"Answer","text":"We ask ChatGPT, Gemini and Perplexity the same questions in fresh chats."}},{"@type":"Question","name":"What happens to our data?","acceptedAnswer":{"@type":"Answer","text":"We use your details to deliver the work. We test with public brand information. Keep private customer data out of your request."}},{"@type":"Question","name":"Can I get a refund?","acceptedAnswer":{"@type":"Answer","text":"Get a full refund any time before we start collecting answers. For a Fix Sprint, after audit delivery and before fixes begin, we refund the price less $249. Cancel Ongoing any time and we won’t charge you after the current month. If we fail to deliver what is listed, we redo the work or refund you."}},{"@type":"Question","name":"Who does the work?","acceptedAnswer":{"@type":"Answer","text":"We collect the answers in fresh chats, software scores them and a person checks every report. Our team at Deep Mist AI FZE LLC reviews the findings and prepares the fixes."}}]}]}</script>
+</head><body>
+<svg class="sr" aria-hidden="true"><symbol id="doc-answers" viewBox="0 0 96 120"><rect class="sheet" x="24" y="6" width="64" height="96" rx="4"/><rect class="sheet" x="16" y="12" width="64" height="96" rx="4"/><rect class="sheet" x="8" y="18" width="64" height="96" rx="4"/><rect class="ink" x="30" y="26" width="34" height="10" rx="4"/><rect class="text" x="16" y="45" width="48" height="3" rx="1.5"/><rect class="text" x="16" y="53" width="42" height="3" rx="1.5"/><rect class="mark" x="15" y="59" width="28" height="9" rx="2"/><rect class="text" x="16" y="62" width="48" height="3" rx="1.5"/><rect class="text" x="16" y="71" width="45" height="3" rx="1.5"/><rect class="text" x="16" y="80" width="30" height="3" rx="1.5"/><rect class="chip" x="16" y="95" width="20" height="9" rx="3"/><rect class="chip" x="40" y="95" width="24" height="9" rx="3"/></symbol><symbol id="doc-again" viewBox="0 0 96 120"><rect class="sheet" x="24" y="6" width="64" height="96" rx="4"/><rect class="sheet" x="16" y="12" width="64" height="96" rx="4"/><rect class="sheet" x="8" y="18" width="64" height="96" rx="4"/><rect class="blue" x="30" y="26" width="34" height="10" rx="4"/><rect class="text" x="16" y="45" width="48" height="3" rx="1.5"/><rect class="text" x="16" y="53" width="42" height="3" rx="1.5"/><rect class="mark" x="15" y="59" width="28" height="9" rx="2"/><rect class="text" x="16" y="62" width="48" height="3" rx="1.5"/><rect class="text" x="16" y="71" width="45" height="3" rx="1.5"/><rect class="text" x="16" y="80" width="30" height="3" rx="1.5"/><rect class="chip" x="16" y="95" width="20" height="9" rx="3"/><rect class="chip" x="40" y="95" width="24" height="9" rx="3"/></symbol><symbol id="doc-list" viewBox="0 0 96 120"><rect class="sheet" x="12" y="18" width="72" height="96" rx="4"/><rect class="ink" x="20" y="27" width="34" height="5" rx="2"/><rect class="blue" x="20" y="42" width="11" height="11" rx="3"/><rect class="text" x="36" y="43" width="40" height="3" rx="1.5"/><rect class="text" x="36" y="49" width="28" height="3" rx="1.5"/><rect class="blue" x="20" y="59" width="11" height="11" rx="3"/><rect class="text" x="36" y="60" width="36" height="3" rx="1.5"/><rect class="text" x="36" y="66" width="25" height="3" rx="1.5"/><rect class="chip" x="20" y="76" width="11" height="11" rx="3"/><rect class="text" x="36" y="77" width="32" height="3" rx="1.5"/><rect class="text" x="36" y="83" width="22" height="3" rx="1.5"/><rect class="chip" x="20" y="93" width="11" height="11" rx="3"/><rect class="text" x="36" y="94" width="28" height="3" rx="1.5"/><rect class="text" x="36" y="100" width="19" height="3" rx="1.5"/></symbol><symbol id="doc-fixes" viewBox="0 0 96 120"><rect class="sheet" x="24" y="6" width="64" height="96" rx="4"/><rect class="sheet" x="16" y="12" width="64" height="96" rx="4"/><rect class="sheet" x="8" y="18" width="64" height="96" rx="4"/><path class="chip" d="M8.500 29V22a3.500 3.500 0 0 1 3.500-3.500h56a3.500 3.500 0 0 1 3.500 3.500v7z"/><rect class="ink" x="16" y="37" width="46" height="5" rx="2"/><rect class="ink" x="16" y="45" width="30" height="5" rx="2"/><rect class="text" x="16" y="58" width="48" height="3" rx="1.5"/><rect class="text" x="16" y="66" width="44" height="3" rx="1.5"/><rect class="text" x="16" y="74" width="47" height="3" rx="1.5"/><rect class="text" x="16" y="82" width="26" height="3" rx="1.5"/><circle class="blue" cx="58" cy="99" r="8"/><path class="tick" d="m54.500 99 2.500 2.600 4.700-5"/></symbol><symbol id="doc-pitches" viewBox="0 0 96 120"><rect class="sheet" x="14" y="18" width="68" height="84" rx="4"/><rect class="text" x="23" y="29" width="22" height="3" rx="1.5"/><rect class="text" x="23" y="40" width="50" height="3" rx="1.5"/><rect class="text" x="23" y="48" width="46" height="3" rx="1.5"/><rect class="text" x="23" y="56" width="49" height="3" rx="1.5"/><rect class="text" x="23" y="64" width="30" height="3" rx="1.5"/><path class="sheet" d="M4 60 48 90 92 60v50a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"/><path class="fold" d="M5.500 112 36 82M90.500 112 60 82"/></symbol><symbol id="doc-report" viewBox="0 0 96 120"><rect class="sheet" x="4" y="18" width="88" height="96" rx="4"/><rect class="ink" x="13" y="27" width="40" height="5" rx="2"/><rect class="chip" x="13" y="41" width="31" height="9" rx="3"/><rect class="blue" x="52" y="41" width="31" height="9" rx="3"/><path class="fold" d="M48 41v64"/><rect class="chip" x="13" y="57" width="8" height="8" rx="2"/><rect class="chip" x="52" y="57" width="8" height="8" rx="2"/><rect class="text" x="25" y="59.5" width="19" height="3" rx="1.5"/><rect class="text" x="64" y="59.5" width="19" height="3" rx="1.5"/><rect class="chip" x="13" y="69" width="8" height="8" rx="2"/><rect class="chip" x="52" y="69" width="8" height="8" rx="2"/><rect class="text" x="25" y="71.5" width="19" height="3" rx="1.5"/><rect class="text" x="64" y="71.5" width="19" height="3" rx="1.5"/><rect class="chip" x="13" y="81" width="8" height="8" rx="2"/><rect class="chip" x="52" y="81" width="8" height="8" rx="2"/><rect class="text" x="25" y="83.5" width="19" height="3" rx="1.5"/><rect class="text" x="64" y="83.5" width="19" height="3" rx="1.5"/><rect class="chip" x="13" y="93" width="8" height="8" rx="2"/><rect class="chip" x="52" y="93" width="8" height="8" rx="2"/><rect class="text" x="25" y="95.5" width="19" height="3" rx="1.5"/><rect class="text" x="64" y="95.5" width="19" height="3" rx="1.5"/></symbol><symbol id="doc-audit" viewBox="0 0 96 120"><rect class="sheet" x="12" y="18" width="72" height="96" rx="4"/><path class="ink" d="M12 58V22a4 4 0 0 1 4-4h64a4 4 0 0 1 4 4v36z"/><circle class="ring" cx="33" cy="38" r="11"/><path class="score" d="M33 27a11 11 0 1 1-10.500 7.700"/><rect class="chip" x="53" y="32" width="22" height="4" rx="2"/><rect class="chip" x="53" y="41" width="15" height="4" rx="2"/><rect class="blue" x="20" y="67" width="7" height="7" rx="2"/><rect class="text" x="32" y="69" width="42" height="3" rx="1.5"/><rect class="blue" x="20" y="79" width="7" height="7" rx="2"/><rect class="text" x="32" y="81" width="42" height="3" rx="1.5"/><rect class="blue" x="20" y="91" width="7" height="7" rx="2"/><rect class="text" x="32" y="93" width="42" height="3" rx="1.5"/></symbol><symbol id="doc-mail" viewBox="0 0 96 120"><rect class="sheet" x="14" y="18" width="68" height="84" rx="4"/><rect class="text" x="23" y="29" width="22" height="3" rx="1.5"/><rect class="text" x="23" y="40" width="50" height="3" rx="1.5"/><rect class="text" x="23" y="48" width="46" height="3" rx="1.5"/><rect class="text" x="23" y="56" width="49" height="3" rx="1.5"/><rect class="text" x="23" y="64" width="30" height="3" rx="1.5"/><path class="sheet" d="M4 60 48 90 92 60v50a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"/><path class="fold" d="M5.500 112 36 82M90.500 112 60 82"/></symbol></svg>
+<a class="skip" href="#gain">Skip the demonstration</a>
+<header><a class="logo" href="#top">WhoCitesYou</a>
+<div class="switch" role="group" aria-label="Whose job this page shows" hidden><button type="button" data-mode-to="example" aria-pressed="true">beehiiv example</button><button type="button" data-mode-to="yours" aria-pressed="false"><span data-fill="tab">Your company</span></button></div>
+<button type="button" hidden id="menu" aria-controls="links" aria-expanded="false">Menu</button>
+<nav id="links" aria-label="Main"><a href="#proof">How it works</a><a href="#pricing">What you get</a><a href="#results">Our work</a><a href="#questions">Questions</a></nav>
+<a class="button" data-free href="#check">Free check</a></header>
+<main id="top">
+<section id="proof" aria-label="One buyer question, from the first answer to the retest">
+<div class="stage" data-i="0"><canvas id="road" aria-hidden="true"></canvas>
+<div class="scene" id="scene"></div>
+<div class="panels">
+<article class="panel" id="step-ask" data-step="0" data-on><h1>Your buyers ask AI what to buy. We fix what gets you left out.</h1>
+<p class="lead">We find out why you are missing, write the fixes, publish them if you give us access, and ask again on day 30.</p>
+<div class="ex" id="slot"><form id="setup" novalidate hidden><p class="title">See it for your company</p>
+<label for="s-company">We are</label><input id="s-company" maxlength="60" autocomplete="organization" placeholder="Your company">
+<label for="s-product">We sell</label><input id="s-product" maxlength="90" autocomplete="off" placeholder="payroll software">
+<label for="s-rival1">Rivals</label><span class="pair"><input id="s-rival1" maxlength="60" autocomplete="off" placeholder="If any"><input id="s-rival2" maxlength="60" autocomplete="off" aria-label="Second rival, if any" placeholder="And another"></span>
+<button class="button">Show my 30 days</button><p class="small" id="setup-status" role="status">What you type stays in your browser until you send the form.</p></form></div>
+<div class="ex actions"><button type="button" class="button" id="open-setup" hidden>Try your company</button><button type="button" class="plain" id="play" hidden><svg viewBox="0 0 12 14" width="11" height="13" aria-hidden="true"><path fill="currentColor" d="M0 0l12 7-12 7z"/></svg><span>Watch example</span></button><a class="button nojs" href="#check">Get a free check</a></div>
+<div class="yours plan30"><p><b>This is the job for <span class="who" data-fill="company">your company</span>.</b> Nothing has been asked yet, so every result is blank.</p>
+<label for="start-date">If we start on</label><input type="date" id="start-date"><p class="small" id="date-status" role="status">An example date. We agree the real one after payment.</p>
+<div class="actions"><button type="button" class="button" data-play><svg viewBox="0 0 12 14" width="11" height="13" aria-hidden="true"><path fill="currentColor" d="M0 0l12 7-12 7z"/></svg><span>Walk through it</span></button><button type="button" class="plain" data-edit>Change details</button><button type="button" class="plain back" data-mode-to="example">Back to beehiiv</button></div></div><div class="props"><div class="prop q" id="q"><p class="asks"><span class="ex">How do I monetize a newsletter with ads and sponsorships?</span><span class="yours"><span data-fill="q0"></span></span></p><p class="tiny"><span class="ex">Asked December 24, 2026. beehiiv runs an ad network for exactly this.</span><span class="yours">A question your buyers could ask. Who will it name?</span></p></div>
+<div class="prop slab chatgpt" id="t0">
+<div class="f front"><div class="says"><p class="top"><b>ChatGPT</b><em class="ex">Names beehiiv</em><em class="yours">Not asked yet</em></p>
+<blockquote class="ex">I'd consider starting with <mark>beehiiv</mark> if you're building a newsletter from scratch. Its Ad Network handles advertiser matching, tracking, reporting and payments.</blockquote><p class="hole yours">The answer goes here, word for word.</p>
+<p class="tiny ex"><span>December 24, 2026, first of two tries</span><button type="button" data-read="chatgpt" aria-label="Read both ChatGPT answers in full" hidden>Read it all</button></p></div>
+<div class="srcs"><p class="top"><b>ChatGPT</b><em class="ex">2 of 2 named beehiiv</em><em class="yours">Not asked yet</em></p><p class="ex">It showed beehiiv’s own pages:</p><p class="yours">The pages it shows go here:</p></div></div>
+<div class="f back"><p class="top"><b>ChatGPT</b><em><b><span class="ex">2 of 2</span><span class="yours">? of 2</span></b> name <span class="ex">beehiiv</span><span class="yours">you</span></em></p><p class="ex">Both answers name it next to Kit, Paved and Passionfroot.</p><p class="yours">Two answers go here, with their dates.</p></div>
+<i class="f top-side"></i><i class="f bottom-side"></i><i class="f left-side"></i><i class="f right-side"></i></div>
+<div class="prop slab gemini" id="t1">
+<div class="f front"><div class="says"><p class="top"><b>Gemini</b><em class="ex">Leaves beehiiv out</em><em class="yours">Not asked yet</em></p>
+<blockquote class="ex">Platforms like <mark>Paved</mark>, <mark>Swapstack</mark>, or built-in ESP ad networks help fill gaps and handle billing, usually taking a cut or offering lower CPMs than direct deals.</blockquote><p class="hole yours">The answer goes here, word for word.</p>
+<p class="tiny ex"><span>December 24, 2026, first of two tries</span><button type="button" data-read="gemini" aria-label="Read both Gemini answers in full" hidden>Read it all</button></p></div>
+<div class="srcs"><p class="top"><b>Gemini</b><em class="ex">1 of 2 named beehiiv</em><em class="yours">Not asked yet</em></p><p class="ex">It showed ten guides, none of them beehiiv’s own:</p><p class="yours">The pages it shows go here:</p></div></div>
+<div class="f back"><p class="top"><b>Gemini</b><em><b><span class="ex">1 of 2</span><span class="yours">? of 2</span></b> name <span class="ex">beehiiv</span><span class="yours">you</span></em></p><p class="ex">The first answer names Paved and Swapstack. The second names beehiiv.</p><p class="yours">Two answers go here, with their dates.</p></div>
+<i class="f top-side"></i><i class="f bottom-side"></i><i class="f left-side"></i><i class="f right-side"></i></div>
+<div class="prop slab perplexity" id="t2">
+<div class="f front"><div class="says"><p class="top"><b>Perplexity</b><em class="ex">Leaves beehiiv out</em><em class="yours">Not asked yet</em></p>
+<blockquote class="ex">Ad networks let you start earning without manual sales outreach. Many publishers combine both approaches, offering a free tier supported by ads and a premium tier behind a paywall.</blockquote><p class="hole yours">The answer goes here, word for word.</p>
+<p class="tiny ex"><span>December 24, 2026, first of two tries</span><button type="button" data-read="perplexity" aria-label="Read both Perplexity answers in full" hidden>Read it all</button></p></div>
+<div class="srcs"><p class="top"><b>Perplexity</b><em class="ex">0 of 2 named beehiiv</em><em class="yours">Not asked yet</em></p><p class="ex">It showed ten guides, none of them beehiiv’s own:</p><p class="yours">The pages it shows go here:</p></div></div>
+<div class="f back"><p class="top"><b>Perplexity</b><em><b><span class="ex">0 of 2</span><span class="yours">? of 2</span></b> name <span class="ex">beehiiv</span><span class="yours">you</span></em></p><p class="ex">Both answers say to use an ad network. Neither says which one.</p><p class="yours">Two answers go here, with their dates.</p></div>
+<i class="f top-side"></i><i class="f bottom-side"></i><i class="f left-side"></i><i class="f right-side"></i></div>
+<div class="fulls"><details class="full" data-engine="chatgpt"><summary>Read both ChatGPT answers in full</summary><div>
+<h3>First time we asked</h3><p class="src">ChatGPT, December 24, 2026. Word for word, including the labels on the page. New private chat, signed-in account.</p>
+<p>Monetizing a newsletter with ads and sponsorships can create recurring revenue without charging your readers a subscription fee. The key is building an engaged audience that businesses are willing to pay to reach.</p><p>You don't necessarily need tens of thousands of subscribers. A small, highly targeted audience can be more valuable than a large, general-interest one.</p><p>1. Choose your advertising model</p><p>Ad format</p><p>How it works</p><p>Illustrative price per issue</p><p>Primary sponsorship</p><p>Prominent ad near the top of the newsletter</p><p>$100–$2,500+</p><p>Secondary sponsorship</p><p>Smaller ad within the newsletter</p><p>$50–$500</p><p>Classified ads</p><p>Short text-based advertisements</p><p>$25–$150</p><p>Sponsored content</p><p>Dedicated article or product feature</p><p>$250–$5,000+</p><p>Dedicated email</p><p>Entire email featuring one advertiser</p><p>$500–$5,000+</p><p>Affiliate marketing</p><p>Earn commissions on sales or leads</p><p>Performance-based</p><p>These are example rates rather than guaranteed market prices. Your niche, readership and engagement will determine what you can charge.</p><p>2. Calculate your potential revenue</p><p>Newsletter advertising is often priced using CPM (cost per thousand impressions), flat-rate sponsorships or performance-based compensation.</p><p>Use this interactive calculator to estimate your potential monthly advertising revenue.</p><p>Newsletter revenue calculator</p><p>Number of subscribers</p><p>CPM per 1,000 subscribers</p><p>$30</p><p>Newsletter issues per month</p><p>4</p><p>Paid ad slots per issue</p><p>2</p><p>Percentage of ad slots sold</p><p>75%</p><p>Estimated monthly gross revenue</p><p>$900</p><p>Price per ad</p><p>$150</p><p>Annual gross revenue</p><p>$10,800</p><p>For direct sponsorships, subscriber-based CPMs of $10–$75 are cited as common industry rates, with specialized business audiences sometimes commanding more. Ad networks may instead pay based on actual opens or clicks.</p><p><mark>beehiiv</mark> Blog</p><p>+1</p><p>Potential revenue as you grow</p><p>Monthly gross revenue at $30 subscriber-based CPM, four issues per month, two ads per issue and 100% sell-through.</p><p>1,000 subscribers</p><p>$240</p><p>5,000 subscribers</p><p>$1,200</p><p>10,000 subscribers</p><p>$2,400</p><p>25,000 subscribers</p><p>$6,000</p><p>50,000 subscribers</p><p>$12,000</p><p>100,000 subscribers</p><p>$24,000</p><p>These are illustrative projections, not guaranteed earnings, and exclude operating expenses, platform fees and taxes.</p><p>3. Use an advertising platform</p><p>You can automate much of the advertising process or sell sponsorships yourself.</p><p>Platform</p><p>Best for</p><p><mark>beehiiv</mark></p><p>Building and monetizing a newsletter in one place</p><p>Kit</p><p>Creators and personal brands</p><p>Passionfroot</p><p>Managing direct sponsorships</p><p><mark>Paved</mark></p><p>Newsletter advertising marketplace</p><p>Who Sponsors Stuff</p><p>Finding potential advertisers</p><p>I'd consider starting with <mark>beehiiv</mark> if you're building a newsletter from scratch. Its Ad Network handles advertiser matching, tracking, reporting and payments. Its ad network requires a paid plan and active sending.</p><p><mark>beehiiv</mark> Help</p><p>+1</p><p>Direct sponsorships give you more control over pricing, relationships and revenue.</p><p>4. Create a newsletter with a profitable niche</p><p>Some audiences are easier to monetize because advertisers can sell high-value products and services to them.</p><p>Newsletter niche</p><p>Potential sponsors</p><p>Monetization potential</p><p>AI and technology</p><p>Software companies, AI tools</p><p>Very high</p><p>Business and entrepreneurship</p><p>SaaS, business services</p><p>Very high</p><p>Personal finance</p><p>Fintech, financial services</p><p>Very high</p><p>Real estate</p><p>Agents, lenders, contractors</p><p>High</p><p>Career opportunities</p><p>Recruiters, education platforms</p><p>High</p><p>Local news and events</p><p>Restaurants, local businesses</p><p>High</p><p>Health and fitness</p><p>Fitness brands, wellness services</p><p>High</p><p>Travel</p><p>Hotels, tour operators</p><p>Moderate–high</p><p>General entertainment</p><p>Consumer brands</p><p>Moderate</p><p>These ratings are qualitative estimates. Ideally, your niche has an identifiable audience, recurring content opportunities and businesses already spending money to reach those readers.</p><p>5. Design your newsletter for sponsorships</p><p>Here's an example of how you could structure a sponsored newsletter without overwhelming readers with advertisements.</p><p>THE DAILY EDGE</p><p>BUSINESS · TECHNOLOGY · OPPORTUNITIES</p><p>Thursday edition · 5-minute read</p><p>PAID SPONSORSHIP</p><p>This edition is presented by [Brand]</p><p>Discover a smarter way to manage your business and save time every week.</p><p>Explore the sponsor's offer →</p><p>Today's top stories</p><p>01. The biggest opportunity in AI</p><p>02. Three tools worth discovering</p><p>SPONSORED MESSAGE</p><p>A resource for business owners</p><p>Short promotional message with a relevant offer.</p><p>03. Today's actionable tip</p><p>Advertise with us · Share with a friend · Unsubscribe</p><p>Start with one primary sponsor and optionally one smaller ad. Keep the majority of your newsletter focused on valuable editorial content.</p><p>6. Create sponsorship packages</p><p>For example, if you have 5,000 engaged subscribers and publish weekly, you could test the following rate card.</p><p>CLASSIFIED AD</p><p>$50</p><p>Per issue</p><p>Short text promotion</p><p>One website link</p><p>Bottom placement</p><p>SECONDARY SPONSOR</p><p>$100</p><p>Per issue</p><p>50-word advertisement</p><p>Clickable link</p><p>Middle placement</p><p>PRIMARY SPONSOR</p><p>$200</p><p>Per issue</p><p>Premium placement</p><p>Logo and ad copy</p><p>Campaign reporting</p><p>MONTHLY PARTNER</p><p>$700</p><p>Per month</p><p>4 primary placements</p><p>Brand visibility</p><p>Monthly reporting</p><p>Monthly packages are particularly attractive because they allow you to generate more predictable revenue instead of constantly finding new advertisers.</p><p>7. Find businesses willing to sponsor you</p><p>You don't have to wait for advertisers to contact you.</p><p>Subscribe to competing newsletters and identify their advertisers.</p><p>Find marketing managers and business owners on LinkedIn.</p><p>Approach software companies and businesses relevant to your niche.</p><p>Create an &quot;Advertise with us&quot; page on your website.</p><p>Prepare a media kit with audience demographics, subscriber count, engagement metrics, publishing schedule and pricing.</p><p>Contact 10–20 qualified potential sponsors each business day.</p><p>Sponsorship outreach email</p><p>Sponsorship opportunity for [Company Name]</p><p>Connect email</p><p>Recipients</p><p>Hi [First Name],</p><p>I run [Newsletter Name], a newsletter reaching [subscriber count] engaged readers interested in [niche].</p><p>I think your company could be a great fit for our audience, particularly because [specific reason].</p><p>We're currently offering sponsorship placements that include prominent brand exposure, promotional copy, a direct link to your website, and campaign performance reporting.</p><p>Our sponsorship packages start at [price] per edition, with discounted monthly partnerships available.</p><p>Would you be interested in reviewing our media kit and upcoming advertising opportunities?</p><p>Best,</p><p>[Your Name]</p><p>8. Protect your audience's trust</p><p>Clearly label paid advertisements and affiliate relationships. Follow applicable FTC advertising disclosure guidelines, and avoid promoting products you wouldn't want associated with your brand.</p><p>Track clicks, conversions, unsubscribe rates and advertiser renewals. Don't rely exclusively on open rates because automated email privacy features can inflate them.</p><p>9. Your first 90-day roadmap</p><p>Days 1–30: Launch</p><p>Select a profitable niche.</p><p>Set up your newsletter platform.</p><p>Publish consistently.</p><p>Aim for your first 500 subscribers.</p><p>Days 31–60: Grow</p><p>Promote content on social media.</p><p>Partner with other newsletters.</p><p>Create a referral program.</p><p>Build your media kit and sponsor prospect list.</p><p>Days 61–90: Monetize</p><p>Apply to relevant advertising networks.</p><p>Begin direct sponsor outreach.</p><p>Test introductory sponsorship prices.</p><p>Convert successful advertisers into monthly partners.</p><p>How to turn it into a $10,000-per-month business</p><p>One possible business model at approximately 25,000 engaged subscribers would be:</p><p>Revenue source</p><p>Monthly revenue</p><p>4 primary sponsorships × $1,500</p><p>$6,000</p><p>4 secondary sponsorships × $500</p><p>$2,000</p><p>8 classified advertisements × $125</p><p>$1,000</p><p>Affiliate commissions</p><p>$1,000</p><p>Total monthly revenue</p><p>$10,000</p><p>Annual gross revenue</p><p>$120,000</p><p>This is a target scenario assuming strong advertiser demand, premium pricing and fully sold inventory.</p><p>My recommendation: Build a free newsletter around a specific, commercially valuable niche, use an advertising network to fill unsold inventory, and gradually transition toward recurring direct sponsorship agreements. That combination offers a good balance between automation, revenue potential and predictable cash flow.</p>
+<h3>Second time we asked</h3><p class="src">ChatGPT, December 24, 2026. Word for word, including the labels on the page. New private chat, signed-in account.</p>
+<p>Monetizing a newsletter with ads and sponsorships can be a highly profitable business model. Unlike paid subscriptions, you can keep your content free, grow your audience and charge businesses for access to your readers.</p><p>The key is that the quality of your audience is often more valuable than its size. A newsletter with 2,000 highly targeted readers can potentially earn more than a general-interest newsletter with 20,000 subscribers.</p><p>1. Choose your advertising model</p><p>There are several ways to generate advertising revenue:</p><p>Advertising model</p><p>How you make money</p><p>Primary sponsorship</p><p>A premium ad placement in each edition</p><p>Secondary sponsorship</p><p>Smaller ads within the newsletter</p><p>Classified ads</p><p>Short paid text listings</p><p>Dedicated email</p><p>An entire email featuring an advertiser</p><p>Affiliate marketing</p><p>Commission on sales or sign-ups</p><p>Sponsored content</p><p>Paid articles, reviews or brand features</p><p>Long-term partnerships</p><p>Recurring monthly sponsorship contracts</p><p>A combination of primary sponsorships, secondary ads and long-term partnerships is a good starting business model.</p><p>2. Determine how much to charge</p><p>Newsletter advertising is commonly priced using a flat fee, CPM (cost per thousand impressions), CPC (cost per click), or CPA (cost per acquisition).</p><p>Here is an illustrative pricing model using a $25–$75 CPM based on delivered emails, assuming one primary sponsor per edition.</p><p>Subscribers reached</p><p>Price per edition</p><p>Monthly revenue (4 editions)</p><p>1,000</p><p>$25–$75</p><p>$100–$300</p><p>5,000</p><p>$125–$375</p><p>$500–$1,500</p><p>10,000</p><p>$250–$750</p><p>$1,000–$3,000</p><p>25,000</p><p>$625–$1,875</p><p>$2,500–$7,500</p><p>50,000</p><p>$1,250–$3,750</p><p>$5,000–$15,000</p><p>100,000</p><p>$2,500–$7,500</p><p>$10,000–$30,000</p><p>These are illustrative rates rather than guaranteed market prices. Some advertisers calculate CPM based on opens rather than delivered emails. Your niche, engagement, audience demographics and advertiser results will determine what you can actually charge.</p><p>3. Calculate your potential newsletter income</p><p>Use this calculator to estimate gross advertising revenue based on your audience, publishing frequency and sponsorship rates.</p><p>Estimated monthly advertising revenue</p><p>$2,400</p><p>Annual revenue</p><p>$28,800</p><p>Price per ad</p><p>$400</p><p>Subscribers reached per edition</p><p>CPM rate</p><p>$40</p><p>Editions per month</p><p>4</p><p>Ads per edition</p><p>2</p><p>Percentage of ad inventory sold</p><p>75%</p><p>Assumes equal pricing for each ad slot. Excludes operating expenses, platform fees and taxes.</p><p>4. Decide where advertisements appear</p><p>You want advertisements to be visible without overwhelming your readers.</p><p>THE DAILY EDITION</p><p>Your Newsletter</p><p>Weekly news, insights and analysis</p><p>Presented by · Primary sponsor</p><p>Featured advertising partner</p><p>Learn more →</p><p>Today's top story</p><p>Sponsored · Secondary advertisement</p><p>A product or service relevant to readers</p><p>Short promotional message and link.</p><p>More news and insights</p><p>Classifieds · Optional paid listings</p><p>Advertise with us · Unsubscribe</p><p>Your primary sponsor gets the most prominent placement and should generally pay the highest rate. Clearly label all paid placements.</p><p>5. Find businesses willing to advertise</p><p>There are two main approaches: advertising networks and direct sales.</p><p>Newsletter advertising networks</p><p>Networks can handle advertiser acquisition, ad tracking and payments for you.</p><p>Platform</p><p>Best for</p><p><mark>beehiiv</mark> Ad Network</p><p>Integrated CPM and CPC advertising</p><p>Kit</p><p>Automated, click-based sponsorships</p><p><mark>Paved</mark></p><p>Newsletter advertising marketplace</p><p>Passionfroot</p><p>Sponsorship sales and management</p><p>Both <mark>beehiiv</mark> and Kit offer built-in advertiser matching on eligible paid plans. Advertising offers and income are not guaranteed.</p><p><mark>beehiiv</mark> Help</p><p>+1</p><p>Selling sponsorships directly</p><p>Direct sales give you greater control over pricing and the potential for higher margins.</p><p>Look for businesses that already advertise in competing newsletters, sponsor podcasts in your niche, run social media advertisements or sell products and services your readers need.</p><p>The people you want to contact typically have job titles such as marketing director, founder, partnerships manager or growth marketing manager.</p><p>6. Create a sponsorship media kit</p><p>Create an &quot;Advertise With Us&quot; page containing:</p><p>Newsletter description and target audience.</p><p>Total subscribers and monthly growth.</p><p>Average open and click rates.</p><p>Audience demographics.</p><p>Advertising placements and pricing.</p><p>Previous advertiser results, when available.</p><p>Contact information and booking instructions.</p><p>Your media kit essentially acts as a sales page for your advertising business. Track verified clicks and conversions where possible, because privacy features can inflate email open rates.</p><p>7. Sell monthly sponsorship packages</p><p>Instead of constantly finding new advertisers, try to convert them into recurring customers.</p><p>For example, assuming you have 10,000 engaged subscribers and publish weekly:</p><p>Single placement</p><p>One newsletter advertisement</p><p>$400</p><p>Monthly sponsor</p><p>Four primary ad placements</p><p>Campaign performance report</p><p>$1,400</p><p>Exclusive monthly partner</p><p>Four primary placements</p><p>One dedicated email</p><p>Industry category exclusivity</p><p>$2,500</p><p>These are example packages you could test, not established market valuations. Monthly contracts make your revenue more predictable and reduce the amount of time you spend selling.</p><p>8. Send sponsorship outreach emails</p><p>Here's a simple email you can customize for prospective advertisers.</p><p>Sponsorship opportunity with [Newsletter Name]</p><p>Connect email</p><p>Recipients</p><p>Hi [First Name],</p><p>I run [Newsletter Name], a newsletter reaching [subscriber count] engaged readers interested in [niche].</p><p>I came across [Company Name] and thought your products could be a great fit for our audience.</p><p>We're currently opening sponsorship opportunities for upcoming editions, including individual placements and monthly partnerships.</p><p>Our newsletter averages:</p><p>[Subscriber count] subscribers</p><p>[Open rate]% open rate</p><p>[Click rate]% click rate</p><p>Would you be interested in reviewing our sponsorship packages and media kit?</p><p>Best,</p><p>[Your Name]</p><p>9. Choose a profitable newsletter niche</p><p>Some audiences are particularly attractive to advertisers because of their purchasing power or buying intent.</p><p>Newsletter niche</p><p>Potential sponsors</p><p>AI and technology</p><p>Software companies, AI tools</p><p>Business and entrepreneurship</p><p>SaaS, business services</p><p>Personal finance</p><p>Banks, financial platforms</p><p>Real estate</p><p>Realtors, lenders, property services</p><p>Local news</p><p>Restaurants, contractors, local businesses</p><p>Career development</p><p>Recruiters, job boards, training providers</p><p>Health and fitness</p><p>Gyms, fitness brands</p><p>Travel</p><p>Hotels, tour operators, travel services</p><p>Industry-specific news</p><p>Equipment vendors, consultants, B2B software</p><p>A local newsletter can be especially interesting because you can sell directly to businesses that may have limited access to other targeted advertising channels.</p><p>10. Your first 90 days</p><p>Days 1–30: Build the foundation</p><p>Choose a niche, launch your newsletter, publish consistently and work toward your first 500 subscribers.</p><p>Days 31–60: Start monetizing</p><p>Create a media kit, identify 100 prospective advertisers and pitch introductory sponsorship packages.</p><p>Days 61–90: Build recurring revenue</p><p>Collect advertiser performance data, pursue renewals, join an eligible ad network and refine your pricing.</p><p>Example: Building a $100,000-a-year newsletter</p><p>Assume you build a newsletter with 25,000 subscribers and publish twice weekly, with eight editions in a typical month.</p><p>Illustrative monthly revenue breakdown</p><p>$9,000 / month</p><p>Primary sponsors</p><p>8 × $750</p><p>$6,000</p><p>Secondary sponsors</p><p>8 × $250</p><p>$2,000</p><p>Classified advertisements</p><p>20 × $50</p><p>$1,000</p><p>Annual gross revenue at full occupancy</p><p>$108,000</p><p>At 75% occupancy: $81,000 annually, before expenses and taxes.</p><p>My recommendation: Start with a free, highly targeted newsletter, sell sponsorships directly to businesses, and use an ad network to fill unsold advertising space. Focus on recurring monthly sponsorships rather than one-off transactions.</p><p>You don't necessarily need tens of thousands of subscribers to start making money. Even a newsletter with 500–1,000 highly targeted readers could attract its first paying sponsor. The most important thing is building an audience that businesses genuinely want to reach.</p></div></details><details class="full" data-engine="gemini"><summary>Read both Gemini answers in full</summary><div>
+<h3>First time we asked</h3><p class="src">Gemini, December 24, 2026. Word for word, including the labels on the page. New private chat, signed-in account.</p>
+<p>Monetizing a newsletter with ads and sponsorships works best when you treat inventory as a targeted media product rather than just leftover email space.</p><p> Sponsors care most about buyer intent, niche fit, and measurable outcomes (leads, trials, local visits, or sales)—not just raw subscriber counts.</p><p>Reddit</p><p>+ 1</p><p>1. Packaging Inventory &amp; Formats</p><p>Offer a few clearly defined placements so media buyers can pick what fits their campaign goal:</p><p>Circle</p><p>Primary / Hero Sponsorship: Top-of-issue placement with a short logo, 100–200 word native copy block, and a primary CTA.</p><p>Richard Riviere</p><p>Secondary / Classified Slots: Mid-issue or footer text blocks, job postings, or tool callouts at a lower price point.</p><p>Dedicated Sends: A standalone email built around one partner’s launch or offer (commands a premium, requires strict relevance).</p><p>Circle</p><p>Multi-Issue Packages: Bundles (e.g., 3–4 issues or monthly/quarterly retainers) that lower your sales overhead and improve sponsor ROI through repetition.</p><p>2. Pricing Models</p><p>Flat-rate per send: Easiest for small-to-mid lists (often viable around 1,000–2,500+ engaged subscribers, though niche B2B can start earlier). Avoids awkward &quot;effective CPM&quot; sticker shock.</p><p>Growth Currency</p><p>CPM (Cost Per Mille / 1,000 sends or opens): Standard for larger lists and agency comparisons;</p><p> clarify whether your math uses total sends or estimated opens.</p><p>Growth Currency</p><p>Performance / Hybrid (CPC or CPA + base): Useful for testing unproven sponsors, though pure CPA shifts all conversion risk onto you.</p><p>3. Building a Media Kit &amp; Proof</p><p>Keep a concise 1–3 page media kit (or /advertise page) updated monthly:</p><p>Mailsoftly</p><p>Audience snapshot: Subscriber count, send cadence, open rate, click-through rate (CTR), and geography/roles.</p><p>Mailsoftly</p><p>Reader profile: What problem your newsletter solves and who reads it.</p><p>Slots &amp; pricing: Exact deliverables, word limits, lead times, and package discounts.</p><p>Mailsoftly</p><p>Proof: Past sponsor logos, testimonials, or anonymized UTM/code performance once you have runs.</p><p>Mailsoftly</p><p>4. Finding Sponsors (Direct vs. Networks)</p><p>Direct outreach (highest margin): Pitch brands whose products you already use, SaaS/tools targeting your exact readers, or organizations with dedicated marketing budgets (agencies, local institutions, event organizers).</p><p> Lead with why your readers fit their buyer persona, not just a rate card.</p><p>Richard Riviere</p><p>+ 1</p><p>Marketplaces &amp; ad networks (lower friction / fill): Platforms like <mark>Paved</mark>, <mark>Swapstack</mark>, or built-in ESP ad networks help fill gaps and handle billing, usually taking a cut or offering lower CPMs than direct deals.</p><p>Richard Riviere</p><p>5. Execution, Tracking &amp; Trust</p><p>Write in your editorial voice: Native framing outperforms generic banner text; disclose sponsorships clearly.</p><p>Instrument attribution: Use UTM parameters, dedicated landing pages, or promo codes so sponsors can prove ROI and renew.</p><p>Enforce guardrails: Cap ad density per issue, reject off-niche buyers, and run a post-campaign check-in to turn one-offs into renewals.</p><p>Practical 30-Day Rollout</p><p>Audit &amp; segment: Pull 90-day open/CTR averages and note top-performing topics/regions.</p><p>Draft your slots &amp; kit: Define 2–3 placements + a multi-send bundle.</p><p>Run outbound sprints: Contact 15–25 high-fit sponsors with a tailored 3-line pitch.</p><p>Debrief &amp; iterate: Share click/lead results after send #1 and adjust copy or offer angles before pitching renewals.</p><p>To tailor this to your newsletter:</p><p>Draft a cold sponsorship outreach email template</p><p>Build a media kit outline and rate structure</p><p>Design an ad-slot layout for my issues</p>
+<h3>Second time we asked</h3><p class="src">Gemini, December 24, 2026. Word for word, including the labels on the page. New private chat, signed-in account.</p>
+<p>Monetizing a newsletter with ads and sponsorships works best when you treat placements like a structured media product rather than one-off favors.</p><p> Most creators combine direct sponsorships (highest margin, repeatable renewals) with ad networks or affiliate/CPA slots (fills gaps and builds early proof).</p><p>Letterhead</p><p>1. Build Sponsorship Inventory First</p><p>Before pitching, design clear, scannable placements that protect reader trust:</p><p>Letterhead</p><p>Primary / top slot: Headline sponsor block near the top; your highest-priced recurring unit.</p><p>SponsorPriceIQ</p><p>Secondary slot: Mid-issue native block (typically around ~55–65% of the primary slot).</p><p>Classified / text link: Short single-line or footer roundup ad (often ~25–40% of primary).</p><p>Dedicated send: Full-issue takeover for launches or webinars (usually ~2x+ primary).</p><p>Keep a 1-page media kit (or an /advertise page) with: subscriber count, 30/90-day open rate, click-through rate (CTR), reader roles/demographics, sample ad copy, and package tiers.</p><p>Letterhead</p><p>2. Price Using Stage-Appropriate Models</p><p>Under ~10k engaged subscribers: Flat fees are usually easier to close than tiny CPM math.</p><p>Newsletrix</p><p>Above ~10k engaged subscribers: CPM (cost per 1,000 sends or opens) makes peer comparisons straightforward.</p><p>Newsletrix</p><p>Hybrids &amp; CPA: Offer a reduced flat floor plus a per-signup/purchase bonus only when conversion tracking is clean.</p><p>SponsorPriceIQ</p><p>Niche / Tier Typical Primary CPM Reference Practical Takeaway</p><p>Finance, fintech, investing ~$50–$120 Highest buyer willingness to pay; strict compliance checks</p><p>B2B SaaS &amp; marketing ~$30–$75 Values job-title specificity and trial/demo clicks</p><p>Tech / developer ~$25–$60 Skeptical of hype; prefers technical accuracy</p><p>News, lifestyle, general ~$15–$45 Relies more on volume, multi-send packages, and local fit</p><p>(Benchmarks vary sharply by geography, list hygiene, and whether CPM is calculated on sends vs. opens.)</p><p>SponsorPriceIQ</p><p>3. Source Advertisers Through Three Channels</p><p>Direct outbound (highest ROI): List 30–50 companies already buying ads in adjacent newsletters (tools like SponsorGap or manual competitor tracking help).</p><p> Pitch the growth/demand-gen lead with one specific angle for your readers.</p><p>sponsorgap.com</p><p>Inbound &amp; reader pull: Add an &quot;Advertise with us&quot; form in your footer and run a one-question reader poll (&quot;What tools or brands do you buy?&quot;) to turn into warm pitches.</p><p>Reddit</p><p>Marketplaces &amp; platform networks: Use built-in sponsor networks (for example, <mark>Beehiiv</mark>'s ad/Boost ecosystem where supported) or newsletter ad marketplaces to monetize early issues while building case studies.</p><p>Circle</p><p>4. Run a Tight Fulfillment &amp; Renewal Loop</p><p>Write native copy: Draft the sponsor block in your voice (with their approval) so it reads like a recommendation.</p><p>Letterhead</p><p>Instrument tracking: Require UTM parameters and, when relevant, promo codes.</p><p>Letterhead</p><p>Sell multi-send bundles: Offer a modest discount on 3–4 issue runs to smooth cash flow.</p><p>SponsorPriceIQ</p><p>Send a post-mortem: Within 48 hours of sending, share opens, unique clicks, top-performing line, and a concrete pitch for the next flight.</p><p>5. Avoid Common Pitfalls</p><p>Over-stuffing issues: Too many ads depress CTR and spike unsubscribes.</p><p>Letterhead</p><p>Anchoring too low: Deep launch discounts become your permanent ceiling in negotiations.</p><p>Newsletrix</p><p>Unlabeled promotions: Always disclose paid placements clearly to maintain credibility and comply with ad rules.</p><p>If you want to execute this on your list:</p><p>Draft a cold sponsorship outreach email for my niche</p><p>Build a sponsorship rate card and packages</p><p>Create a media kit outline for advertisers</p></div></details><details class="full" data-engine="perplexity"><summary>Read both Perplexity answers in full</summary><div>
+<h3>First time we asked</h3><p class="src">Perplexity, December 24, 2026. Word for word, including the labels on the page. New private chat, signed-in account.</p>
+<p>To monetize a newsletter with ads and sponsorships, start by growing a steady subscriber base, since monetizing too early is a common mistake. Then offer direct sponsorships or join an ad network. Sponsorships usually pay by the thousand opens, and direct sponsors need a one-page media kit listing your audience demographics, open rates, and sample ads.</p><p>memberful</p><p>+2</p><p>Ad networks let you start earning without manual sales outreach. Many publishers combine both approaches, offering a free tier supported by ads and a premium tier behind a paywall.</p><p>mailadx</p><p>+1</p>
+<h3>Second time we asked</h3><p class="src">Perplexity, December 24, 2026. Word for word, including the labels on the page. New private chat, signed-in account.</p>
+<p>To monetize a newsletter with ads and sponsorships, start by selling direct sponsorships to brands in your niche, then add an ad network as your list grows. Start with a one-page media kit listing your audience demographics, open rates, and sample ads, then reach out to brands in your niche. Sponsorship pricing is usually set per thousand opens, and some publishers also use ad networks for programmatic revenue. Most successful newsletters combine both with a free tier funded by ads and a premium tier with exclusive content.</p><p>mailadx</p><p>+2</p></div></details></div></div></article>
+<article class="panel" id="step-names" data-step="1"><h2>The buyer leaves with a shortlist. Are you on it?</h2>
+<p class="ex">We ask twice, because answers change. ChatGPT named beehiiv both times, Gemini once and Perplexity never. beehiiv runs an ad network for exactly this.</p><p class="yours">We ask twice, because answers change. Then you see who gets named: <span data-fill="field">you or someone else</span>.</p>
+<p class="stat"><b>48%</b> of US professionals who use AI at work use it to narrow the shortlist. <a href="https://www.semrush.com/blog/how-ai-shapes-b2b-buying/">Semrush, July 2026</a></p>
+<dl><div><dt>Who</dt><dd>Our team asks, in a fresh chat every time</dd></div><div><dt>You have</dt><dd>Every answer, word for word, with its date</dd></div></dl><div class="props"></div></article>
+<article class="panel" id="step-all" data-step="2"><h2>We ask 12 questions like that, on all three assistants.</h2>
+<p class="ex">This is a full audit of beehiiv from July 2026: named in 33 of 36 answers, 79 out of 100. Even a strong brand has gaps.</p><p class="yours">A first draft for <span class="who" data-fill="company">your company</span>. You change what you like and approve all 12 before we start.</p>
+<p>We repeat the four that matter most, so you get 48 answers.</p>
+<dl><div><dt>Who</dt><dd>Our team collects, software scores</dd></div><div><dt>You have</dt><dd>48 answers, word for word</dd></div></dl><div class="props"><div class="prop" id="wall"><p class="cols"><span><span class="ex">beehiiv, July 2026</span><span class="yours"><span data-fill="company"></span></span></span><span class="cells"><b>ChatGPT</b><b>Gemini</b><b>Perplexity</b></span></p>
+<ol class="ex board"><li><button type="button" aria-pressed="false"><span class="t">What is beehiiv?</span><span class="cells"><i class="yes"></i><i class="yes"></i><i class="yes"></i></span><span class="sr">ChatGPT: named. Gemini: named. Perplexity: named</span></button></li><li><button type="button" aria-pressed="false"><span class="t">How much does beehiiv cost? Is the free plan any good?</span><span class="cells"><i class="yes"></i><i class="yes"></i><i class="yes"></i></span><span class="sr">ChatGPT: named. Gemini: named. Perplexity: named</span></button></li><li><button type="button" aria-pressed="false"><span class="t">Best newsletter platform in 2026</span><span class="cells"><i class="yes"></i><i class="yes"></i><i class="yes"></i></span><span class="sr">ChatGPT: named. Gemini: named. Perplexity: named</span></button></li><li><button type="button" aria-pressed="false"><span class="t">beehiiv vs Substack, which should I choose for a paid newsletter?</span><span class="cells"><i class="yes"></i><i class="yes"></i><i class="yes"></i></span><span class="sr">ChatGPT: named. Gemini: named. Perplexity: named</span></button></li><li><button type="button" aria-pressed="false"><span class="t">Best Substack alternatives</span><span class="cells"><i class="yes"></i><i class="yes"></i><i class="yes"></i></span><span class="sr">ChatGPT: named. Gemini: named. Perplexity: named</span></button></li><li><button type="button" aria-pressed="false"><span class="t">How do I monetize a newsletter with ads and sponsorships?</span><span class="cells"><i class="yes"></i><i class="no"></i><i class="no"></i></span><span class="sr">ChatGPT: named. Gemini: left out. Perplexity: left out</span></button></li><li><button type="button" aria-pressed="false"><span class="t">Best email platform for creators who want to grow an audience</span><span class="cells"><i class="yes"></i><i class="yes"></i><i class="yes"></i></span><span class="sr">ChatGPT: named. Gemini: named. Perplexity: named</span></button></li><li><button type="button" aria-pressed="false"><span class="t">beehiiv vs Kit (ConvertKit) for a solo creator</span><span class="cells"><i class="yes"></i><i class="yes"></i><i class="yes"></i></span><span class="sr">ChatGPT: named. Gemini: named. Perplexity: named</span></button></li><li><button type="button" aria-pressed="true"><span class="t">How to grow a newsletter from 0 to 10,000 subscribers</span><span class="cells"><i class="yes"></i><i class="yes"></i><i class="no"></i></span><span class="sr">ChatGPT: named. Gemini: named. Perplexity: left out</span></button></li><li><button type="button" aria-pressed="false"><span class="t">Is beehiiv worth it for a serious paid newsletter business?</span><span class="cells"><i class="yes"></i><i class="yes"></i><i class="yes"></i></span><span class="sr">ChatGPT: named. Gemini: named. Perplexity: named</span></button></li><li><button type="button" aria-pressed="false"><span class="t">Best newsletter platform for a media company running multiple newsletters</span><span class="cells"><i class="yes"></i><i class="yes"></i><i class="yes"></i></span><span class="sr">ChatGPT: named. Gemini: named. Perplexity: named</span></button></li><li><button type="button" aria-pressed="false"><span class="t">What's the cheapest way to start a professional email newsletter?</span><span class="cells"><i class="yes"></i><i class="yes"></i><i class="yes"></i></span><span class="sr">ChatGPT: named. Gemini: named. Perplexity: named</span></button></li></ol><ol class="yours board"><li><button type="button" aria-pressed="true"><span class="t"></span><span class="cells"><i class="none two"></i><i class="none two"></i><i class="none two"></i></span><span class="sr">Asked twice on each assistant. No answers yet.</span></button></li><li><button type="button" aria-pressed="false"><span class="t"></span><span class="cells"><i class="none two"></i><i class="none two"></i><i class="none two"></i></span><span class="sr">Asked twice on each assistant. No answers yet.</span></button></li><li><button type="button" aria-pressed="false"><span class="t"></span><span class="cells"><i class="none two"></i><i class="none two"></i><i class="none two"></i></span><span class="sr">Asked twice on each assistant. No answers yet.</span></button></li><li><button type="button" aria-pressed="false"><span class="t"></span><span class="cells"><i class="none two"></i><i class="none two"></i><i class="none two"></i></span><span class="sr">Asked twice on each assistant. No answers yet.</span></button></li><li><button type="button" aria-pressed="false"><span class="t"></span><span class="cells"><i class="none"></i><i class="none"></i><i class="none"></i></span><span class="sr">Asked once on each assistant. No answers yet.</span></button></li><li><button type="button" aria-pressed="false"><span class="t"></span><span class="cells"><i class="none"></i><i class="none"></i><i class="none"></i></span><span class="sr">Asked once on each assistant. No answers yet.</span></button></li><li><button type="button" aria-pressed="false"><span class="t"></span><span class="cells"><i class="none"></i><i class="none"></i><i class="none"></i></span><span class="sr">Asked once on each assistant. No answers yet.</span></button></li><li><button type="button" aria-pressed="false"><span class="t"></span><span class="cells"><i class="none"></i><i class="none"></i><i class="none"></i></span><span class="sr">Asked once on each assistant. No answers yet.</span></button></li><li><button type="button" aria-pressed="false"><span class="t"></span><span class="cells"><i class="none"></i><i class="none"></i><i class="none"></i></span><span class="sr">Asked once on each assistant. No answers yet.</span></button></li><li><button type="button" aria-pressed="false"><span class="t"></span><span class="cells"><i class="none"></i><i class="none"></i><i class="none"></i></span><span class="sr">Asked once on each assistant. No answers yet.</span></button></li><li><button type="button" aria-pressed="false"><span class="t"></span><span class="cells"><i class="none"></i><i class="none"></i><i class="none"></i></span><span class="sr">Asked once on each assistant. No answers yet.</span></button></li><li><button type="button" aria-pressed="false"><span class="t"></span><span class="cells"><i class="none"></i><i class="none"></i><i class="none"></i></span><span class="sr">Asked once on each assistant. No answers yet.</span></button></li></ol>
+<p class="tiny"><span class="ex"><i class="yes"></i> named <i class="no"></i> left out. July used other accounts and settings, so it is not a before for December.</span><span class="yours"><i class="none"></i> no answer yet <i class="none two"></i> asked twice</span></p></div></div></article>
+<article class="panel" id="step-why" data-step="3"><h2>Then we find out why you were left out.</h2>
+<p class="ex">ChatGPT cited beehiiv’s own pages and named it. Perplexity cited none of them and did not. That is our clearest lead, not proof: 8 of the 9 guides we could open do mention beehiiv.</p><p class="yours">We read every answer that skips <span class="who" data-fill="company">your company</span>, see which pages it used, and check your own site against six common causes.</p>
+<p class="ex small">What speaks against it: on a question about growing a newsletter, Perplexity did cite two beehiiv pages and still did not name it. So we fix the likeliest cause first, then ask again.</p>
+<dl><div><dt>Who</dt><dd>Our team reads, a person checks the report</dd></div><div><dt>You have</dt><dd>The report and a ranked fix list</dd></div></dl><div class="props"><div class="prop chips" id="own"><p class="label">Pages ChatGPT showed on beehiiv.com</p><ul class="ex"><li>Ad Network FAQ</li><li>Ad Network for Publishers</li><li>What sponsorships cost</li></ul><ul class="yours blank3"><li></li><li></li><li></li></ul></div>
+<div class="prop chips" id="guides"><p class="label ex">Pages Perplexity showed, both times</p><ul class="ex"><li>memberful.com</li><li>monetizes.net</li><li>mailadx.com</li><li>admailr.com</li><li>bannertag.com</li><li>fanspicy.com</li><li>jobboardly.com</li><li>letterbid.com</li><li>bestsends.com</li><li>kardow.com</li></ul><ul class="yours checks"><li><i class="none"></i>No page of yours answers it</li><li><i class="none"></i>The answer sits too deep in a page</li><li><i class="none"></i>A price or feature is wrong</li><li><i class="none"></i>AI tools cannot read the page</li><li><i class="none"></i>Rivals get compared, you do not</li><li><i class="none"></i>A list covers your market without you</li></ul></div></div></article>
+<article class="panel" id="step-fix" data-step="4"><h2>We write the fix. You do not get homework.</h2>
+<p class="ex">A page that answers the buyer’s exact question first, then gives beehiiv’s facts, then says who it does not suit. You confirm every fact.</p><p class="yours">Up to 10 fixes like this for <span class="who" data-fill="company">your company</span>. Each answers a question you were left out of, and you confirm every fact.</p>
+<dl><div><dt>Who</dt><dd>We write, you check the facts</dd></div><div><dt>You have</dt><dd>Finished text, ready to publish</dd></div></dl><div class="props"><div class="prop" id="page"><p class="bar"><span class="ex">A new page for beehiiv.com</span><span class="yours">A new page for <span data-fill="company"></span></span><b id="state">Draft</b></p>
+<div class="body now ex"><p class="h">How do I monetize a newsletter with ads and sponsorships?</p>
+<p>There are two ways. Sell sponsorships yourself, or join an ad network.</p>
+<p>On beehiiv, the <mark>Ad Network</mark> finds the advertisers and handles payments. You choose the offers and earn per 1,000 unique opens or per unique click. You need a paid plan and must be actively sending.</p>
+<p>Swapstack has been part of beehiiv since 2023. Not on beehiiv? Its network does not work with other email providers.</p></div>
+<div class="body yours"><p class="h" data-fill="q2"></p><p class="hole">The short answer, in plain words.</p><p class="hole">The facts about <span class="who" data-fill="company">your company</span>, confirmed by you.</p><p class="hole">Who it does not suit.</p></div>
+<div class="sign"><button type="button" id="approve" class="ex" hidden>Approve</button><span id="approved" role="status">Nothing goes live without your yes.</span></div>
+<p class="tiny foot"><span class="ex">Our example. Not published by beehiiv and not sent to them.</span><span class="yours">Not written yet. We write it after the audit.</span></p></div>
+<div class="prop" id="facts"><div class="ex"><p class="label">Every fact has a source</p><ul><li>You choose the offers, paid by opens or clicks <span>beehiiv Ad Network FAQ</span></li><li>Paid plan and active sending <span>beehiiv Ad Network FAQ</span></li><li>beehiiv bought Swapstack in 2023 <a href="https://www.beehiiv.com/blog/beehiiv-acquires-swapstack">beehiiv.com/blog/<wbr>beehiiv-acquires-swapstack</a></li></ul></div>
+<div class="yours"><p class="label">Ideas for your fixes</p><ul id="ideas"></ul><p class="tiny">Your answers decide the real list.</p></div></div></div></article>
+<article class="panel" id="step-live" data-step="5"><h2>You approve it. Then it goes live.</h2>
+<p>Give us access and we publish it. No access? Your team gets the files. You also get a pitch for each list or review site worth being on, ready for you to send.</p>
+<p class="ex try">Try it: press Approve on the page.</p>
+<dl><div><dt>Who</dt><dd>You approve. We publish, or your team does</dd></div><div><dt>You have</dt><dd>Approved fixes and your pitches</dd></div></dl><div class="props"><div class="prop" id="pitch"><p class="bar"><span>Pitch</span><b><span class="ex">Ready to send</span><span class="yours">Not written yet</span></b></p><div class="body ex"><p><b>To:</b> one of the ten guides</p>
+<p>Hello, Perplexity shows your guide to people who ask how to earn from newsletter ads. If you cover ad networks, please consider describing the beehiiv Ad Network. We can send the facts and where they come from.</p></div>
+<div class="body yours"><p><b>To:</b> <span class="gap">a site your answers used</span></p><p>Hello, <span class="gap">assistant</span> shows your page to people who ask “<span data-fill="ask"></span>”, so please consider adding <span class="who" data-fill="company">your company</span>.</p></div><p class="tiny foot"><span class="ex">Our example. Not sent.</span><span class="yours">Not sent. We write it after the audit.</span></p></div></div></article>
+<article class="panel" id="step-again" data-step="6"><h2>On day 30 we ask everything again.</h2>
+<p class="ex">Same questions, same assistants, same settings. You see what got better, what did not and what got worse. Nothing was published for beehiiv, so its day 30 is empty.</p><p class="yours">Same questions, same assistants, same settings. You see what got better, what did not and what got worse.</p>
+<dl><div><dt>Who</dt><dd>Our team asks, a person checks the report</dd></div><div><dt>You have</dt><dd>48 new answers and a before and after report</dd></div></dl>
+<div class="actions"><a class="button ex" href="#pricing">See what you get for $1,490</a><a class="button yours" href="#check">Use my questions for a free check</a></div><div class="props"><div class="prop" id="again"><p class="bar"><span><span class="ex">The same question, asked again</span><span class="yours">The same 12 questions, asked again</span></span></p>
+<table><caption>How often is <span class="ex">beehiiv</span><span class="yours"><span data-fill="company"></span></span> named?</caption><thead><tr><td></td><th scope="col"><span class="ex">December 24, 2026</span><span class="yours"><span data-when="d1">Day 1</span></span></th><th scope="col"><span data-when="d30">Day 30</span></th></tr></thead><tbody>
+<tr><th scope="row">ChatGPT</th><td class="y"><span class="ex">2 of 2</span><span class="yours"><span class="hole">No answer yet</span></span></td><td><span class="hole">No answer yet</span></td></tr><tr><th scope="row">Gemini</th><td class="y"><span class="ex">1 of 2</span><span class="yours"><span class="hole">No answer yet</span></span></td><td><span class="hole">No answer yet</span></td></tr><tr><th scope="row">Perplexity</th><td class="n"><span class="ex">0 of 2</span><span class="yours"><span class="hole">No answer yet</span></span></td><td><span class="hole">No answer yet</span></td></tr></tbody></table>
+<div class="blank" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><p class="tiny foot">Your 48 new answers go here, whatever they say.</p></div></div></article>
 </div>
-</header>
-<main>
-<canvas hidden aria-hidden="true"></canvas>
-<section class="opening">
-<div class="intro">
-<h1>Will AI <br>pick <em>you?</em></h1>
-<p>Buyers ask ChatGPT, Gemini and Perplexity what to buy. We find out who gets named, fix what’s missing on your site and test again.</p>
-<div class="play" hidden>
-<div class="fields"><label>Company<input placeholder="Your brand" maxlength="48" id="brand" autocomplete="organization"></label>
-<label>Category<input placeholder="e.g. payments" maxlength="80" id="category"></label></div>
-<small id="preview" aria-live="polite" hidden></small><small>Put your company on the ball. Illustration only.</small>
-</div>
-<div class="actions"><a class="button arrow" data-free href="#check">Get a free check</a><a class="textlink" href="#sprint">See the Fix Sprint</a></div>
-</div>
-<div class="runway"><div class="stage pit" aria-hidden="true"><span class="tag"></span></div></div>
-<div class="turn">
-<h2>If AI skips you, buyers may too.</h2>
-<p>They can choose a competitor without ever seeing <strong id="who">your brand</strong>.</p>
-<a class="button arrow" data-free href="#check">Check my brand for free</a>
-<p id="kind" aria-hidden="true" hidden></p>
-<button hidden id="again">Replay the drop ↻</button>
+<div class="tray" aria-hidden="true"><p>In your hands so far</p><ul><li data-from="2"><b>48</b> answers</li><li data-from="3"><b>1</b> ranked fix list</li><li data-from="4"><b>Up to 10</b> fixes</li><li data-from="5"><b>1</b> pitch per site</li><li data-from="6"><b>48</b> new answers</li><li data-from="6"><b>1</b> before and after report</li></ul></div>
+<nav class="rail" aria-label="Steps of the job" hidden><button type="button" id="toggle" aria-label="Play all steps"><svg viewBox="0 0 14 14" width="14" height="14" aria-hidden="true"><path class="go" fill="currentColor" d="M2 0l11 7-11 7z"/><path class="pause" fill="currentColor" d="M1 0h4v14H1zM9 0h4v14H9z"/></svg></button><p id="where"></p><button type="button" class="plain" id="swap">Your company</button><ol><li><button type="button" data-go="0"><b>Ask</b><span data-when="d1">Day 1</span></button></li><li><button type="button" data-go="1"><b>The shortlist</b><span data-when="b5">Within 5 business days</span></button></li><li><button type="button" data-go="2"><b>All 12 questions</b><span data-when="b5">Within 5 business days</span></button></li><li><button type="button" data-go="3"><b>The reason</b><span data-when="b5">Within 5 business days</span></button></li><li><button type="button" data-go="4"><b>The fix</b><span data-when="d8">Weeks 2 and 3</span></button></li><li><button type="button" data-go="5"><b>Going live</b><span data-when="d8">Weeks 2 and 3</span></button></li><li><button type="button" data-go="6"><b>Ask again</b><span data-when="d30">Day 30</span></button></li></ol></nav>
 </div></section>
-<section id="proof"><div class="bound split">
-<div class="evidence">
-<h2>Only one of three named Ziina.</h2>
-<p class="context">We asked about sending money in the UAE, where Ziina is a payment app.</p>
-<h3>What's the best way to send money to friends in the UAE?</h3>
-<div hidden class="engines" role="group" aria-label="Choose an AI answer"><button data-engine="gemini" aria-controls="gemini"><img src="assets/gemini.svg" alt="">Gemini</button><button data-engine="chatgpt" aria-controls="chatgpt"><img src="assets/openai.svg" alt="">ChatGPT</button><button data-engine="perplexity" aria-controls="perplexity"><img src="assets/perplexity.svg" alt="">Perplexity</button>
-</div>
-<div aria-live="polite">
-<div id="gemini"><strong>Gemini</strong>
-<blockquote>“… Careem Pay and <mark>Ziina</mark> are incredibly popular for peer-to-peer payments; you just need your friend's phone number, and the money moves instantly. …”</blockquote>
-<div class="verdict"><b>Ziina: mentioned</b><time datetime="2026-07-08">8 July 2026</time>
-</div>
-</div>
-<div id="chatgpt"><strong>ChatGPT</strong>
-<blockquote>“… International money transfer services: Companies such as <u>Wise</u>, <u>Remitly</u>, <u>Western Union</u>, and <u>MoneyGram</u> are popular for sending money to the UAE. …”</blockquote>
-<div class="verdict missing"><b>Ziina: not mentioned</b><time datetime="2026-07-08">8 July 2026</time>
-</div>
-</div>
-<div id="perplexity"><strong>Perplexity</strong>
-<blockquote>“… <u>Wise</u> notes that bank transfers are usually the cheapest way to fund an international transfer, though they can be slower. …”</blockquote>
-<div class="verdict missing"><b>Ziina: not mentioned</b><time datetime="2026-07-08">8 July 2026</time>
-</div>
-</div>
-</div>
-<div class="recap">Gemini named Ziina. ChatGPT and Perplexity did not.</div>
-</div>
-<div class="stage answers" aria-hidden="true"><span class="tag">Ziina</span></div>
+<dialog id="reader" aria-labelledby="reader-title"><div class="head"><h2 id="reader-title">The full answer</h2><button type="button" data-close>Close</button></div><div id="reader-text" tabindex="0"></div></dialog>
+<dialog id="setup-box" aria-label="Your company"><div class="head"><h2>Your company</h2><button type="button" data-close>Close</button></div><div id="setup-slot"></div></dialog>
+
+<section id="gain"><div class="wrap">
+<h2>What you gain: a fair shot at the shortlist.</h2>
+<ol class="haul"><li><p class="things"><span class="item"><svg class="doc doc-answers" viewBox="0 0 96 120" aria-hidden="true"><use href="#doc-answers"/></svg><span class="tag"><b>48</b> answers</span></span><span class="item"><svg class="doc doc-list" viewBox="0 0 96 120" aria-hidden="true"><use href="#doc-list"/></svg><span class="tag"><b>1</b> ranked fix list</span></span></p><h3>You see where AI skips you</h3><p>Every place an assistant skips you, names someone else or gets a fact wrong, in the order to fix it.</p><p class="ex">For beehiiv: the question about making money from ads.</p><p class="yours">For <span class="who" data-fill="company">your company</span>: 48 boxes, all still blank.</p></li><li><p class="things"><span class="item"><svg class="doc doc-fixes" viewBox="0 0 96 120" aria-hidden="true"><use href="#doc-fixes"/></svg><span class="tag"><b>Up to 10</b> fixes</span></span></p><h3>Your pages answer them</h3><p>The right facts, in plain text, on the questions that bring in money.</p><p class="ex">For beehiiv: one page that opens with the buyer’s own words.</p><p class="yours">For you: the pages to win those questions.</p></li><li><p class="things"><span class="item"><svg class="doc doc-pitches" viewBox="0 0 96 120" aria-hidden="true"><use href="#doc-pitches"/></svg><span class="tag"><b>1</b> pitch per site</span></span></p><h3>The sites AI reads hear about you</h3><p>A ready pitch for each list or review site worth being on.</p><p class="ex">For beehiiv: the guides Perplexity showed.</p><p class="yours">For you: the sites your own answers used.</p></li><li><p class="things"><span class="item"><svg class="doc doc-again" viewBox="0 0 96 120" aria-hidden="true"><use href="#doc-again"/></svg><span class="tag"><b>48</b> new answers</span></span><span class="item"><svg class="doc doc-report" viewBox="0 0 96 120" aria-hidden="true"><use href="#doc-report"/></svg><span class="tag"><b>1</b> comparison</span></span></p><h3>You can show your boss what changed</h3><p>Dated answers from both days, side by side, including what got worse.</p><p class="ex">For beehiiv: empty, because nothing was published.</p><p class="yours">For <span class="who" data-fill="company">your company</span>: <span data-when="d1">day 1</span> next to <span data-when="d30">day 30</span>.</p></li></ol>
+<div class="survey"><p class="hundred" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></p>
+<div><h3><b>66 of 100</b> US professionals who use AI at work regularly use it to research vendors.</h3>
+<p class="small">Source: <a href="https://www.semrush.com/blog/how-ai-shapes-b2b-buying/">Semrush, July 8, 2026</a>. It surveyed 643 US business professionals. These figures are from the 519 who use AI at work. Semrush sells tools in this market.</p></div>
+<div class="share"><p>What they use for product research</p><dl><div><dt>ChatGPT</dt><dd>71%</dd></div><div><dt>Gemini</dt><dd>61%</dd></div><div><dt>Perplexity</dt><dd>18%</dd></div></dl><p>We ask all three.</p></div></div>
 </div></section>
-<section id="results"><div class="bound">
-<div class="headline"><div class="roller" aria-hidden="true"></div><h2>Tabby scored 96.<br>Ziina scored 43.</h2></div>
-<p>AI visibility out of 100 for five brands. We audited these brands independently. They are not clients.</p>
-<div class="scores">
-<a class="score" style="--n:96" href="samples/tabby-mini-audit.html"><b>96</b><span>Tabby</span></a>
-<a class="score" style="--n:83" href="samples/calcom-mini-audit.html"><b>83</b><span>Cal.com</span></a>
-<a class="score" style="--n:79" href="samples/beehiiv-ai-visibility-audit.html"><b>79</b><span>beehiiv</span></a>
-<a class="score" style="--n:73" href="samples/sarwa-mini-audit.html"><b>73</b><span>Sarwa</span></a>
-<a class="score" style="--n:43" href="samples/ziina-ai-visibility-audit.html"><b>43</b><span>Ziina</span></a>
-</div>
-<a class="textlink" href="methodology.html">How we score visibility</a></div></section>
-<section class="paper correction"><div class="bound">
-<div class="split">
-<div id="fee-example" class="receipt corrected">
-<div class="stage fees" aria-hidden="true"><span class="tag">Ziina</span></div>
-<div class="ticket old">Gemini <b>~2.9% + AED 1.00</b></div>
-<div class="ticket new">Receiving payments <b>2.6% + AED 1</b></div></div>
-<div class="example"><h2>Gemini got the fee wrong.</h2>
-<p>From our Ziina audit. Ziina is not a client. They did not publish this example.</p>
 
-<div>
-<h3 id="gemini-fees">What Gemini said</h3>
-<time datetime="2026-07-08">8 July 2026</time>
-<p class="buyer-question">How can a small business in Dubai accept card payments online without a POS terminal?</p>
-<table class="fee-quote" aria-labelledby="gemini-fees">
-<thead><tr><th scope="col">Provider</th><th scope="col">Best For</th><th scope="col">Typical Fees (Approx.)</th></tr></thead>
-<tbody>
-<tr><th scope="row">Ziina</th><td>Social sellers &amp; freelancers</td><td><strong>~2.9% + AED 1.00</strong></td></tr>
-</tbody>
-</table>
-<h3>What was wrong</h3>
-<p>Ziina’s site listed 2.6% + AED 1 as its standard rate for receiving payments. The 2.9% + AED 1 rate was for sending money by card. A buyer comparing fees would see the wrong price.</p>
-</div>
-<div class="guide">
-<b>The fix · Ziina Business fees</b>
-<h3 id="business-fees">What does it cost to accept payments with Ziina?</h3>
-<table aria-labelledby="business-fees">
-<thead><tr><th scope="col">Option</th><th scope="col">Ziina fee</th></tr></thead>
-<tbody>
-<tr><th scope="row">Receive a payment at the standard rate</th><td><mark>2.6% + AED 1</mark></td></tr>
-<tr><th scope="row">Send money by debit or credit card</th><td>2.9% + AED 1</td></tr>
-</tbody>
-</table>
-<p>Rates listed on ziina.com in July 2026.</p>
-</div>
-</div>
+<section id="pricing"><div class="wrap">
+<h2>What you get for your money, email by email.</h2>
+<fieldset><legend class="sr">Choose a plan to see its emails</legend>
+<label><input type="radio" name="plan-view" value="free"><b class="name">Free check</b><span class="price"><strong>$0</strong> No payment</span><span class="fact"><em>What it is for</em> A first look, before you pay</span><span class="fact"><em>What arrives</em> 3 buyer questions and 1 clear finding by email</span><span class="fact"><em>How long</em> We email you when we have checked</span><span class="look" aria-hidden="true"></span></label>
+<label><input type="radio" name="plan-view" value="audit"><b class="name">Audit</b><span class="price"><strong>$249</strong> One payment</span><span class="fact"><em>What it is for</em> Know where you are left out, and why</span><span class="fact"><em>What arrives</em> Every answer and a ranked fix list</span><span class="fact"><em>How long</em> 5 business days</span><span class="look" aria-hidden="true"></span></label>
+<label><input type="radio" name="plan-view" value="sprint" checked><b class="name">Fix Sprint</b><span class="price"><strong>$1,490</strong> One payment</span><span class="fact"><em>What it is for</em> Get it fixed and tested again</span><span class="fact"><em>What arrives</em> The full audit, up to 10 fixes, your pitches and a before and after report</span><span class="fact"><em>How long</em> 30 days, then the report</span><span class="look" aria-hidden="true"></span></label>
+<label><input type="radio" name="plan-view" value="ongoing"><b class="name">Ongoing</b><span class="price"><strong>$490</strong> Per month</span><span class="fact"><em>What it is for</em> Keep fixing, month after month</span><span class="fact"><em>What arrives</em> 4 new fixes, a retest and a short written report</span><span class="fact"><em>How long</em> Every month. Cancel any time</span><span class="look" aria-hidden="true"></span></label></fieldset>
+<div class="plan" id="plan-free"><div class="intro"><h3>Free check, email by email</h3>
+<p>3 buyer questions on 3 engines. One clear finding by email.</p></div>
+<ol class="inbox"><li><p class="when"><b>After you send the form</b></p><div class="mail"><p class="from">From WhoCitesYou</p><h4>Your free check request</h4><p>We ask 3 buyer questions twice on each of the 3 assistants, and read all 18 answers for you.</p></div><p class="get"><span class="item"><svg class="doc doc-answers" viewBox="0 0 96 120" aria-hidden="true"><use href="#doc-answers"/></svg><span class="tag"><b>3</b> questions</span></span></p></li><li><p class="when"><b>When we have checked</b></p><div class="mail"><p class="from">From WhoCitesYou</p><h4>Your free AI check</h4><p>The clearest thing we found, the exact words the assistant used and what we would fix first.</p></div><p class="get"><span class="item"><svg class="doc doc-mail" viewBox="0 0 96 120" aria-hidden="true"><use href="#doc-mail"/></svg><span class="tag"><b>1</b> clear finding</span></span></p></li></ol>
+<div class="buy"><p><b>What we need from you.</b> Your website and what you sell. No payment, no access.</p><div class="actions"><a class="button" data-free href="#check">Get a free check</a><p class="small"><a href="free-check-example.html">See an example</a></p></div></div></div>
+<div class="plan" id="plan-audit"><div class="intro"><h3>Audit, email by email</h3>
+<p>12 buyer questions on 3 engines. We repeat the questions that matter most. Get every answer and a ranked fix list in 5 business days. Start a sprint within 30 days for full credit.</p></div>
+<ol class="inbox"><li><p class="when"><b>After payment</b></p><div class="mail"><p class="from">From WhoCitesYou</p><h4>Please confirm your questions</h4><p>The 12 questions, the rivals we track and the start date. You reply with changes or “confirmed”.</p></div><p class="get"><span class="item"><svg class="doc doc-list" viewBox="0 0 96 120" aria-hidden="true"><use href="#doc-list"/></svg><span class="tag"><b>12</b> questions</span></span></p></li><li><p class="when"><b><span class="ex">Within 5 business days</span><span class="yours"><span data-when="b5">Within 5 business days</span></span></b><span class="yours">Within 5 business days</span></p><div class="mail"><p class="from">From WhoCitesYou</p><h4>Your AI visibility audit for <span class="who" data-fill="company">your company</span></h4><p>A PDF with your score, who gets named instead of you, wrong facts and what to fix first. A second file has every answer: 12 questions on 3 assistants, with the 4 that matter most asked twice.</p></div><p class="get"><span class="item"><svg class="doc doc-answers" viewBox="0 0 96 120" aria-hidden="true"><use href="#doc-answers"/></svg><span class="tag"><b>48</b> answers</span></span><span class="item"><svg class="doc doc-audit" viewBox="0 0 96 120" aria-hidden="true"><use href="#doc-audit"/></svg><span class="tag"><b>1</b> audit report</span></span></p></li><li><p class="when"><b>Within 30 days</b></p><div class="mail"><p class="from">Your choice</p><h4>Start a sprint if you want one</h4><p>You get full credit. Email us before you pay and we will send an invoice for $1,241.</p></div><p class="get"><span class="item"><svg class="doc doc-mail" viewBox="0 0 96 120" aria-hidden="true"><use href="#doc-mail"/></svg><span class="tag"><b>$249</b> credit</span></span></p></li></ol>
+<div class="buy"><p><b>What we need from you.</b> Your website, product name, market and rivals. No access to your site.</p><div class="actions"><a class="button" href="start.html?plan=audit">Choose Audit, $249</a><p class="small">Full refund any time before we start collecting answers. <a href="refunds.html">Refund terms</a></p></div></div></div>
+<div class="plan" id="plan-sprint"><div class="intro"><h3>Fix Sprint, email by email</h3>
+<p>The full audit, including every answer and a ranked fix list. Up to 10 fixes written and ready to publish, and we publish them if you give us access. A ready-to-send pitch for each list or review site worth being on. A full retest on day 30 with a before and after report.</p></div>
+<ol class="inbox"><li><p class="when"><b>After payment</b></p><div class="mail"><p class="from">From WhoCitesYou</p><h4>Please confirm your questions</h4><p>The 12 questions, the rivals we track and the start date. You reply with changes or “confirmed”.</p></div><p class="get"><span class="item"><svg class="doc doc-list" viewBox="0 0 96 120" aria-hidden="true"><use href="#doc-list"/></svg><span class="tag"><b>12</b> questions</span></span></p></li><li><p class="when"><b><span class="ex">Within 5 business days</span><span class="yours"><span data-when="b5">Within 5 business days</span></span></b><span class="yours">Within 5 business days</span></p><div class="mail"><p class="from">From WhoCitesYou</p><h4>Your AI visibility audit for <span class="who" data-fill="company">your company</span></h4><p>A PDF with your score, who gets named instead of you, wrong facts and what to fix first. A second file has every answer: 12 questions on 3 assistants, with the 4 that matter most asked twice.</p></div><p class="get"><span class="item"><svg class="doc doc-answers" viewBox="0 0 96 120" aria-hidden="true"><use href="#doc-answers"/></svg><span class="tag"><b>48</b> answers</span></span><span class="item"><svg class="doc doc-audit" viewBox="0 0 96 120" aria-hidden="true"><use href="#doc-audit"/></svg><span class="tag"><b>1</b> audit report</span></span></p></li><li><p class="when"><b><span class="ex">Weeks 2 and 3</span><span class="yours"><span data-when="d8">Weeks 2 and 3</span></span></b><span class="yours">Weeks 2 and 3</span></p><div class="mail"><p class="from">From WhoCitesYou</p><h4>Fixes for your approval</h4><p>Buyer guides, comparison pages, corrected facts, answers for pages you have. You answer approved, change or skip.</p></div><p class="get"><span class="item"><svg class="doc doc-fixes" viewBox="0 0 96 120" aria-hidden="true"><use href="#doc-fixes"/></svg><span class="tag"><b>Up to 10</b> fixes</span></span></p></li><li><p class="when"><b><span class="ex">End of week 3</span><span class="yours"><span data-when="d21">End of week 3</span></span></b><span class="yours">End of week 3</span></p><div class="mail"><p class="from">From WhoCitesYou</p><h4>Your fixes are ready</h4><p>Live links if we publish, files if your team does. You send the pitches, so they come from you.</p></div><p class="get"><span class="item"><svg class="doc doc-pitches" viewBox="0 0 96 120" aria-hidden="true"><use href="#doc-pitches"/></svg><span class="tag"><b>1</b> pitch for each site worth being on</span></span></p></li><li><p class="when"><b><span class="ex">After day 30</span><span class="yours">After <span data-when="d30">After day 30</span></span></b><span class="yours">After day 30</span></p><div class="mail"><p class="from">From WhoCitesYou</p><h4>Before and after for <span class="who" data-fill="company">your company</span></h4><p>What got better, what stayed the same and what got worse. That brings you to 96 answers.</p></div><p class="get"><span class="item"><svg class="doc doc-again" viewBox="0 0 96 120" aria-hidden="true"><use href="#doc-again"/></svg><span class="tag"><b>48</b> new answers</span></span><span class="item"><svg class="doc doc-report" viewBox="0 0 96 120" aria-hidden="true"><use href="#doc-report"/></svg><span class="tag"><b>1</b> before and after report</span></span></p></li></ol>
+<div class="buy"><p><b>What we need from you.</b> Your website, product name, market and rivals. One person who confirms facts and approves. Site access only if you want us to publish.</p><div class="actions"><a class="button" href="start.html?plan=sprint">Start the Fix Sprint, $1,490</a><p class="small">Full refund any time before we start collecting answers. <a href="refunds.html">Refund terms</a></p></div></div></div>
+<div class="plan" id="plan-ongoing"><div class="intro"><h3>Ongoing, email by email</h3>
+<p>4 new fixes a month, a monthly retest and a short written report. Cancel any time.</p></div>
+<ol class="inbox"><li><p class="when"><b>Early in the month</b></p><div class="mail"><p class="from">From WhoCitesYou</p><h4>Your list for this month</h4><p>The 4 fixes we suggest next, from your ranked list and the last retest.</p></div><p class="get"><span class="item"><svg class="doc doc-list" viewBox="0 0 96 120" aria-hidden="true"><use href="#doc-list"/></svg><span class="tag"><b>4</b> fixes planned</span></span></p></li><li><p class="when"><b>During the month</b></p><div class="mail"><p class="from">From WhoCitesYou</p><h4>Fixes for your approval</h4><p>Finished text for each one. We publish with your access, or send the files.</p></div><p class="get"><span class="item"><svg class="doc doc-fixes" viewBox="0 0 96 120" aria-hidden="true"><use href="#doc-fixes"/></svg><span class="tag"><b>4</b> fixes</span></span></p></li><li><p class="when"><b>End of the month</b></p><div class="mail"><p class="from">From WhoCitesYou</p><h4>This month’s report for <span class="who" data-fill="company">your company</span></h4><p>What we did, what got better, what stayed the same and what got worse.</p></div><p class="get"><span class="item"><svg class="doc doc-again" viewBox="0 0 96 120" aria-hidden="true"><use href="#doc-again"/></svg><span class="tag"><b>48</b> new answers</span></span><span class="item"><svg class="doc doc-report" viewBox="0 0 96 120" aria-hidden="true"><use href="#doc-report"/></svg><span class="tag"><b>1</b> short written report</span></span></p></li></ol>
+<div class="buy"><p><b>What we need from you.</b> One person who can approve 4 fixes a month.</p><div class="actions"><a class="button" href="start.html?plan=ongoing">Choose Ongoing, $490 a month</a><p class="small">Cancel any time. We won’t charge you after the current month. <a href="refunds.html">Refund terms</a></p></div></div></div>
+</div></section>
 
-</div></div></section>
-<section id="process"><div class="transfer" aria-hidden="true"></div><div class="bound">
-<h2>We measure, fix and retest in 30 days.</h2>
-<div class="machine"><div class="track"><i></i><i></i><i></i><div class="traveller"><span class="tag"></span></div></div></div>
-<div class="sequence">
-<div><b>Week 1</b>
-<h3>Measure</h3>
-<p>Get the answers to 12 buyer questions on 3 engines and a ranked list of gaps.</p>
-</div>
-<div><b>Weeks 2 and 3</b>
-<h3>Fix</h3>
-<p>Get up to 10 publishable fixes, from buyer guides to machine-readable facts, plus pitches to sites AI quotes. You approve what goes live.</p>
-</div>
-<div><b>Day 30</b>
-<h3>Retest</h3>
-<p>We repeat the questions. Your report shows the answers before and after, side by side.</p>
-</div>
-</div>
+<section id="results"><div class="wrap">
+<div class="opening"><h2>Why believe us? Check our work before you pay.</h2>
+<p class="lead">Nobody has finished a sprint with us yet, so we show no client results. Here is finished work you can read, and every claim in it points to an answer.</p></div>
+<div class="proofs"><div class="study"><h3>We added one word. The shortlist changed.</h3>
+<p>We asked all three assistants for the best customer feedback software, first for “a SaaS company”, then for “a B2B SaaS company”.</p>
+<table><thead><tr><th scope="col">Answers that named</th><th scope="col">for SaaS</th><th scope="col">for B2B SaaS</th></tr></thead><tbody><tr><th scope="row">Canny</th><td><span class="six" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span> 6 of 6</td><td><span class="six" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span> 6 of 6</td></tr><tr><th scope="row">Survicate</th><td><span class="six" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span> 6 of 6</td><td><span class="six" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i></span> 2 of 6</td></tr><tr><th scope="row">ProductLift</th><td><span class="six" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i><i></i></span> 1 of 6</td><td><span class="six" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span> 4 of 6</td></tr><tr><th scope="row">Enterpret</th><td><span class="six" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span> 0 of 6</td><td><span class="six" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span> 4 of 6</td></tr></tbody></table>
+<p class="small">December 24, 2026. Two runs on each assistant, so a small sample. Answers also vary by chance.</p>
+<p><a href="ai-software-recommendations.html">Read the whole study</a></p></div>
+<div class="audits"><h3>Open two finished audits.</h3>
+<a class="audit" href="samples/beehiiv-ai-visibility-audit.html"><span class="mark100"><b>79</b> of 100</span><span class="about"><strong>beehiiv</strong><span>12 questions, 36 answers</span></span><span class="marks" aria-hidden="true"><span><i class="yes"></i><i class="yes"></i><i class="yes"></i><i class="yes"></i><i class="yes"></i><i class="yes"></i><i class="yes"></i><i class="yes"></i><i class="yes"></i><i class="yes"></i><i class="yes"></i><i class="yes"></i></span><span><i class="yes"></i><i class="yes"></i><i class="yes"></i><i class="yes"></i><i class="yes"></i><i class="no"></i><i class="yes"></i><i class="yes"></i><i class="yes"></i><i class="yes"></i><i class="yes"></i><i class="yes"></i></span><span><i class="yes"></i><i class="yes"></i><i class="yes"></i><i class="yes"></i><i class="yes"></i><i class="no"></i><i class="yes"></i><i class="yes"></i><i class="no"></i><i class="yes"></i><i class="yes"></i><i class="yes"></i></span></span></a>
+<a class="audit" href="samples/calcom-mini-audit.html"><span class="mark100"><b>83</b> of 100</span><span class="about"><strong>Cal.com</strong><span>3 questions, 18 answers</span></span><span class="marks" aria-hidden="true"><span><i class="yes"></i><i class="yes"></i><i class="yes"></i></span><span><i class="yes"></i><i class="yes"></i><i class="yes"></i></span><span><i class="yes"></i><i class="yes"></i><i class="yes"></i></span></span></a>
+<p class="small">One mark for each question on each assistant. Red means left out. Scores from July 2026. We audited both on our own initiative. They are not clients. <a href="methodology.html">How we score</a></p></div></div>
+</div></section>
 
-<details class="report"><summary>See an example from the Ziina audit</summary>
-<p>We audited Ziina on our own initiative on 8 July 2026. Ziina is not a client.</p>
-<table role="table">
-<caption>Did each assistant name Ziina?</caption>
-<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Buyer question</th><th role="columnheader" scope="col">Gemini</th><th role="columnheader" scope="col">ChatGPT</th><th role="columnheader" scope="col">Perplexity</th></tr></thead>
-<tbody role="rowgroup">
-<tr role="row"><th role="rowheader" scope="row">What's the best way to send money to friends in the UAE?</th><td role="cell"><mark>Named</mark></td><td role="cell" class="missing">Not named</td><td role="cell" class="missing">Not named</td></tr>
-<tr role="row"><th role="rowheader" scope="row">How do I create a payment link to charge a customer in the UAE?</th><td role="cell"><mark>Named</mark></td><td role="cell" class="missing">Not named</td><td role="cell" class="missing">Not named</td></tr>
-<tr role="row"><th role="rowheader" scope="row">Stripe alternatives for UAE startups</th><td role="cell"><mark>Named</mark></td><td role="cell"><mark>Named</mark></td><td role="cell"><mark>Named</mark></td></tr>
-</tbody>
-</table>
-<a class="textlink" href="samples/ziina-ai-visibility-audit.html">Read the full Ziina report</a>
+<section id="questions"><div class="wrap"><h2>Questions your boss will ask</h2>
+<div class="faq"><details open><summary>Do you guarantee a recommendation?</summary><p>We cannot promise what an AI will say. We promise the work, the evidence and the retest.</p></details>
+<details><summary>Why not use a $29 tracking tool?</summary><p>A tool tells you the score. We do the work that can change it.</p></details>
+<details><summary>Do you need access to our site?</summary><p>Only if you want us to publish the fixes. Otherwise we send everything to your team.</p></details>
+<details><summary>Which engines do you test?</summary><p>We ask ChatGPT, Gemini and Perplexity the same questions in fresh chats.</p></details></div>
+<div class="faq"><details open><summary>What happens to our data?</summary><p>We use your details to deliver the work. We test with public brand information. Keep private customer data out of your request.</p></details>
+<details><summary>Can I get a refund?</summary><p>Get a full refund any time before we start collecting answers. For a Fix Sprint, after audit delivery and before fixes begin, we refund the price less $249. Cancel Ongoing any time and we won’t charge you after the current month. If we fail to deliver what is listed, we redo the work or refund you.</p></details>
+<details><summary>Who does the work?</summary><p>We collect the answers in fresh chats, software scores them and a person checks every report. Our team at Deep Mist AI FZE LLC reviews the findings and prepares the fixes.</p></details><p class="write">Another question? Write to <a data-email href="mailto:socialmedia@whocitesyou.com">socialmedia@whocitesyou.com</a>.</p></div></div></section>
 
-</details></div></section>
-<section id="pricing" ><div class="bound">
-<h2>Fix Sprint for $1,490.</h2>
-<p>All prices in USD.</p>
-<div class="compare">
-<span class="tag rail-label" aria-hidden="true"></span>
-<div class="picker">
-<div class="stage rail" aria-hidden="true"></div>
-<div class="stops"><a href="#free">Free</a><a href="#audit">Audit</a><a href="#sprint">Sprint</a><a href="#ongoing">Ongoing</a></div>
-</div>
-<div class="offers">
-<div class="option" id="free">
-<h3>Free check <span>$0</span>
-</h3>
-<p>3 buyer questions on 3 engines. One clear finding by email.</p><a class="textlink" data-free href="#check">Get a free check</a>
-</div>
-<div class="option" id="audit">
-<h3>Audit <span>$249 one-time</span>
-</h3>
-<p>12 buyer questions on 3 engines. We repeat the questions that matter most. Get every answer and a ranked fix list in 5 business days. Start a sprint within 30 days for full credit.</p><a class="textlink" href="start.html?plan=audit">Choose Audit</a>
-</div>
-<div id="sprint">
-<h3>Fix Sprint</h3><strong>$1,490 <small>one-time</small></strong>
-
-<ul>
-<li>The full audit, including every answer and a ranked fix list.</li>
-<li>Up to 10 fixes written and ready to publish, and we publish them if you give us access.</li>
-<li>A ready-to-send pitch for each list or review site worth being on.</li>
-<li>A full retest on day 30 with a before and after report.</li>
-</ul><a class="button arrow" href="start.html?plan=sprint">Start the Fix Sprint</a>
-<p>We cannot promise what an AI will say. We promise the work, the evidence and the retest.</p>
-</div>
-<div class="option" id="ongoing">
-<h3>Ongoing <span>$490 per month</span>
-</h3>
-<p>4 new fixes a month, a monthly retest and a short written report. Cancel any time.</p><a class="textlink" href="start.html?plan=ongoing">Choose Ongoing</a>
-</div>
-</div></div></div></section>
-<section class="bound split faq">
-<div>
-<h2>Questions</h2>
-<p>Want to discuss a buyer question?</p>
-<a class="textlink" data-email href="mailto:socialmedia@whocitesyou.com">socialmedia@whocitesyou.com</a>
-
-</div>
-<div>
-<details>
-<summary>Do you guarantee a recommendation?</summary>
-<p>We cannot promise what an AI will say. We promise the work, the evidence and the retest.</p>
-</details>
-<details>
-<summary>Why not use a $29 tracking tool?</summary>
-<p>A tool tells you the score. We do the work that can change it.</p>
-</details>
-<details>
-<summary>Do you need access to our site?</summary>
-<p>Only if you want us to publish the fixes. Otherwise we send everything to your team.</p>
-</details>
-<details>
-<summary>Which engines do you test?</summary>
-<p>We ask ChatGPT, Gemini and Perplexity the same questions in fresh chats.</p>
-</details>
-<details>
-<summary>What happens to our data?</summary>
-<p>We use your details to deliver the work. We test with public brand information. Keep private customer data out of your request.</p>
-</details>
-<details>
-<summary>Can I get a refund?</summary>
-<p>Get a full refund any time before we start collecting answers. For a Fix Sprint, after audit delivery and before fixes begin, we refund the price less $249. Cancel Ongoing any time and we won’t charge you after the current month. If we fail to deliver what is listed, we redo the work or refund you.</p>
-</details>
-<details>
-<summary>Who does the work?</summary>
-<p>We collect the answers in fresh chats, software scores them and a person checks every report. Our team at Deep Mist AI FZE LLC reviews the findings and prepares the fixes.</p>
-</details>
-</div>
-<div class="spectators" aria-hidden="true"></div>
-</section>
-<section id="check" class="paper">
-<div class="bound split">
-<div>
-<h2>Get your free AI check.</h2>
-
-<p>We ask ChatGPT, Gemini and Perplexity 3 questions your buyers ask and email you the clearest finding. No payment needed. <a href="free-check-example.html">See an example</a>. Prefer email? Write to <a data-email href="mailto:socialmedia@whocitesyou.com">socialmedia@whocitesyou.com</a>.</p><div class="stage finish" aria-hidden="true"><span class="tag"></span></div>
-</div>
+<section id="check"><div class="wrap finish">
+<div><h2>See what AI tells your buyers. Free.</h2>
+<p>We ask ChatGPT, Gemini and Perplexity 3 questions your buyers ask and email you the clearest finding. No payment needed. <a href="free-check-example.html">See an example</a></p>
+<div class="preview" id="preview"><h3 class="ex">Questions we could ask for you</h3><h3 class="yours">The first 3 questions for <span class="who" data-fill="company">your company</span></h3><ol><li>What is the best payroll software for a small team?</li><li>What are the main options for payroll software, and how do they compare?</li><li>What should I look for when choosing payroll software?</li></ol><p class="ex">Examples only. Type your category and they change with you.</p><p class="yours">They are in your note. Change anything you like.</p></div></div>
 <form method="post" action="https://formsubmit.co/b4694db65ea68c1bc26d5820027c3f59">
-<label>Name<input name="name" autocomplete="name" required>
-</label>
-<label>Work email<input name="email" type="email" autocomplete="email" required>
-</label>
+<label>Name<input name="name" autocomplete="name" required></label>
+<label>Work email<input name="email" type="email" autocomplete="email" required></label>
 <label>Company<input name="company" autocomplete="organization"></label>
-<label>Category<input name="category"></label>
-<label>Website<input name="website" inputmode="url" autocomplete="url" placeholder="example.com" required>
-</label>
+<label>Category<input name="category" placeholder="e.g. payroll"></label>
+<label>Website<input name="website" inputmode="url" autocomplete="url" placeholder="example.com" required></label>
 <label>Plan<select name="plan">
 <option value="free">Free check</option>
 <option value="audit">Audit</option>
 <option value="sprint">Fix Sprint</option>
-<option value="ongoing">Ongoing</option></select>
-</label>
-<label>Note (optional)<textarea name="note" rows="3"></textarea>
-</label>
+<option value="ongoing">Ongoing</option></select></label>
+<label>Note (optional)<textarea name="note" rows="2"></textarea></label>
 <input hidden name="_honey"><input type="hidden" name="_next" value="https://whocitesyou.com/thanks.html">
-<button class="button arrow">Send request</button> <a href="privacy.html">Privacy policy</a>
+<button class="button">Send request</button> <a href="privacy.html">Privacy policy</a>
 <p role="status"></p></form>
-</div>
-</section>
+</div></section>
 </main>
-<footer class="bound">
-<div><a class="logo" href="./">WhoCites<span>You</span></a>
-<p>Deep Mist AI FZE LLC</p><a data-email href="mailto:socialmedia@whocitesyou.com">socialmedia@whocitesyou.com</a>
-</div>
-<div><a href="methodology.html">Methodology</a><a href="what-is-geo.html">What is GEO?</a><a href="ai-visibility-uae-fintech.html">UAE fintech study</a><a href="ai-software-recommendations.html">B2B software study</a><a href="gpt-5-6-brand-visibility.html">GPT-5.6 study</a>
-</div>
-<div><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a><a href="refunds.html">Refunds</a>
-</div>
-</footer>
+<footer><div class="wrap"><div><a class="logo" href="#top">WhoCitesYou</a><p>Deep Mist AI FZE LLC</p><a data-email href="mailto:socialmedia@whocitesyou.com">socialmedia@whocitesyou.com</a></div>
+<nav aria-label="Our work"><a href="methodology.html">Methodology</a><a href="what-is-geo.html">What is GEO?</a><a href="ai-software-recommendations.html">B2B software study</a></nav>
+<nav aria-label="Audits"><a href="samples/beehiiv-ai-visibility-audit.html">beehiiv audit</a><a href="samples/calcom-mini-audit.html">Cal.com audit</a></nav>
+<nav aria-label="Legal"><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a><a href="refunds.html">Refunds</a></nav></div></footer>
 </body></html>

@@ -1,22 +1,21 @@
+// The answers in a published audit: open or close them all, and print them all.
 const answers = [...document.querySelectorAll(".query-list details")];
 const showAll = document.querySelector(".query-list button");
-function expanded() {
-  return answers.every((item) => item.open);
-}
+const allOpen = () => answers.every((item) => item.open);
 function label() {
-  showAll.textContent = expanded() ? "Collapse all answers" : "Expand all answers";
+  showAll.textContent = allOpen() ? "Close every answer" : "Open every answer";
 }
 showAll.hidden = false;
 showAll.onclick = () => {
-  const open = !expanded();
-  answers.forEach((item) => item.open = open);
+  const open = !allOpen();
+  answers.forEach((item) => (item.open = open));
 };
 answers.forEach((item) => item.addEventListener("toggle", label));
-let collapsed;
+let closed;
 window.addEventListener("beforeprint", () => {
-  collapsed = answers.filter((item) => !item.open);
-  collapsed.forEach((item) => item.open = true);
+  closed = answers.filter((item) => !item.open);
+  closed.forEach((item) => (item.open = true));
 });
 window.addEventListener("afterprint", () => {
-  collapsed?.forEach((item) => item.open = false);
+  closed?.forEach((item) => (item.open = false));
 });
